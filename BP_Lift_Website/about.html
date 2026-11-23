@@ -17,27 +17,39 @@
   <div class="topbar">
     <div class="container topbar-inner">
       <div class="topbar-track" aria-label="Contact details">
-        <span class="topbar-item">☎ <b>Call:</b> <a href="tel:+919730496789">+91 97304 96789</a> / <a
-            href="tel:+919370250537">+91 93702 50537</a></span>
-        <span class="topbar-item">✉ <b>Email:</b> <a
-            href="mailto:bpliftspune@gmail.com">bpliftspune@gmail.com</a></span>
-        <span class="topbar-item">📍 <b>Location:</b> Karvenagar, Pune - 411052</span>
-        <span class="topbar-item">🏢 <b>500+ Lifts across Pune &amp; Still Growing</b> · 24 Years Experience</span>
-        <span class="topbar-item">☎ <b>Call:</b> <a href="tel:+919730496789">+91 97304 96789</a></span>
-        <span class="topbar-item">✉ <b>Email:</b> <a
-            href="mailto:bpliftspune@gmail.com">bpliftspune@gmail.com</a></span>
+        <div class="topbar-item topbar-phone">
+          <span class="topbar-icon">☎</span>
+          <a href="tel:+919730496789" class="topbar-link" title="Call BP LIFTS">
+            <span class="phone-full">+91 97304 96789</span>
+            <span class="phone-compact">97304 96789</span>
+          </a>
+          <span class="topbar-sep">/</span>
+          <a href="tel:+919370250537" class="topbar-link" title="Call BP LIFTS Alternate">
+            <span class="phone-full">+91 93702 50537</span>
+            <span class="phone-compact">93702 50537</span>
+          </a>
+        </div>
+        <div class="topbar-item topbar-email">
+          <span class="topbar-icon">✉</span>
+          <a href="mailto:bpliftspune@gmail.com" class="topbar-link" title="Email BP LIFTS">bpliftspune@gmail.com</a>
+        </div>
+        <div class="topbar-item topbar-location">
+          <span class="topbar-icon">📍</span>
+          <span class="loc-full">Karvenagar, Pune - 411052</span>
+          <span class="loc-short">Pune</span>
+        </div>
       </div>
     </div>
   </div>
 
   <!-- MAIN HEADER -->
-  <header class="site-header">
+  <header class="site-header" id="siteHeader">
     <div class="container nav-wrap">
       <a class="brand" href="index.html" aria-label="BP LIFTS home">
         <img src="images/bplogo.jpeg" alt="BP LIFTS Logo" class="site-logo">
       </a>
-      <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
-      <nav class="nav-links" aria-label="Main navigation">
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+      <nav class="nav-links" id="navLinks" aria-label="Main navigation">
         <a href="index.html" data-page="home">Home</a>
         <a href="about.html" data-page="about" class="active">About Us</a>
 
@@ -60,7 +72,6 @@
         </div>
 
         <a href="services.html" data-page="services">Our Services</a>
-
         <a href="contact.html" data-page="contact">Contact Us</a>
         <a class="btn btn-primary" href="contact.html#quote">Get a Quote <span>↗</span></a>
       </nav>
@@ -337,7 +348,7 @@
     </div>
     <div class="container footer-bottom">
       <span>@<span data-year>2026</span> BP LIFTS. All rights reserved.</span>
-      <span>Developed by MindAxis Innovation Pvt. Ltd.</span>
+      <span>Developed by <a href="https://mindaxisinnovation.com/" target="_blank" rel="noopener noreferrer">MindAxis Innovation Pvt. Ltd.</a></span>
     </div>
   </footer>
 

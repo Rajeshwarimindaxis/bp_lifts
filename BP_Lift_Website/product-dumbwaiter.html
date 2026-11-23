@@ -17,32 +17,39 @@
   <div class="topbar">
     <div class="container topbar-inner">
       <div class="topbar-track" aria-label="Contact details">
-        <span class="topbar-item">☎ <b>Call:</b> <a href="tel:+919730496789">+91 97304 96789</a> / <a href="tel:+919370250537">+91 93702 50537</a></span>
-        <span class="topbar-item">✉ <b>Email:</b> <a href="mailto:bpliftspune@gmail.com">bpliftspune@gmail.com</a></span>
-        <span class="topbar-item">📍 <b>Location:</b> Karvenagar, Pune - 411052</span>
-        <span class="topbar-item">🏢 <b>500+ Lifts across Pune &amp; Still Growing</b> · 24 Years Experience</span>
-        <span class="topbar-item">☎ <b>Call:</b> <a href="tel:+919730496789">+91 97304 96789</a> / <a href="tel:+919370250537">+91 93702 50537</a></span>
-        <span class="topbar-item">✉ <b>Email:</b> <a href="mailto:bpliftspune@gmail.com">bpliftspune@gmail.com</a></span>
-        <span class="topbar-item">📍 <b>Location:</b> Karvenagar, Pune - 411052</span>
-        <span class="topbar-item">🏢 <b>500+ Lifts across Pune &amp; Still Growing</b> · 24 Years Experience</span>
+        <div class="topbar-item topbar-phone">
+          <span class="topbar-icon">☎</span>
+          <a href="tel:+919730496789" class="topbar-link" title="Call BP LIFTS">
+            <span class="phone-full">+91 97304 96789</span>
+            <span class="phone-compact">97304 96789</span>
+          </a>
+          <span class="topbar-sep">/</span>
+          <a href="tel:+919370250537" class="topbar-link" title="Call BP LIFTS Alternate">
+            <span class="phone-full">+91 93702 50537</span>
+            <span class="phone-compact">93702 50537</span>
+          </a>
+        </div>
+        <div class="topbar-item topbar-email">
+          <span class="topbar-icon">✉</span>
+          <a href="mailto:bpliftspune@gmail.com" class="topbar-link" title="Email BP LIFTS">bpliftspune@gmail.com</a>
+        </div>
+        <div class="topbar-item topbar-location">
+          <span class="topbar-icon">📍</span>
+          <span class="loc-full">Karvenagar, Pune - 411052</span>
+          <span class="loc-short">Pune</span>
+        </div>
       </div>
     </div>
   </div>
 
   <!-- HEADER & NAVIGATION -->
   <header class="site-header" id="siteHeader">
-    <div class="container nav-wrap header-inner">
+    <div class="container nav-wrap">
       <a class="brand" href="index.html" aria-label="BP LIFTS home">
         <img src="images/bplogo.jpeg" alt="BP LIFTS Logo" class="site-logo">
       </a>
-
-      <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation menu" aria-expanded="false">
-        <span></span>
-        <span></span>
-        <span></span>
-      </button>
-
-      <nav class="nav-links" id="navLinks" aria-label="Main Navigation">
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+      <nav class="nav-links" id="navLinks" aria-label="Main navigation">
         <a href="index.html" data-page="home">Home</a>
         <a href="about.html" data-page="about">About Us</a>
 
@@ -65,7 +72,6 @@
         </div>
 
         <a href="services.html" data-page="services">Our Services</a>
-
         <a href="contact.html" data-page="contact">Contact Us</a>
         <a class="btn btn-primary" href="contact.html?product=dumbwaiter#quote">Get a Quote <span>↗</span></a>
       </nav>
@@ -100,13 +106,61 @@
               </div>
             </div>
           </div>
+        </div>
+      </div>
+    </section>
 
-          <div class="product-hero-visual">
-            <img src="images/dumbwaiter.jpg"
-              alt="BP LIFTS Commercial and Residential Food Grade Stainless Steel Dumbwaiter Elevator">
-            <div class="visual-hud-overlay">
-              <span class="visual-hud-tag">▲ Food &amp; Hospital Grade SS 304</span>
-              <span>IS 14665 Compliance &amp; Pune Lift Act Certified</span>
+    <!-- PRODUCT SHOWCASE OVERVIEW (Image on one side, short info on other) -->
+    <section class="section product-overview-section" id="overview">
+      <div class="container">
+        <div class="product-overview-grid">
+          <div class="product-overview-media reveal-card reveal-from-left">
+            <div class="product-overview-img-wrap">
+              <img loading="lazy" src="images/dumbwaiter.jpg"
+                alt="BP LIFTS Commercial and Residential Food Grade Stainless Steel Dumbwaiter Elevator">
+              <div class="visual-hud-overlay">
+                <span class="visual-hud-tag">▲ Food &amp; Hospital Grade SS 304</span>
+                <span>IS 14665 Compliance &amp; Pune Lift Act Certified</span>
+              </div>
+            </div>
+          </div>
+          <div class="product-overview-info reveal-card reveal-from-right">
+            <div class="eyebrow"><span class="eyebrow-dot"></span> Product Overview</div>
+            <h2>Hygienic &amp; Compact Vertical Service Transit</h2>
+            <p class="overview-lead">Precision small-freight vertical service elevators engineered specifically for restaurants, multi-story commercial kitchens, hospital pathology labs, pharmaceutical dispensaries, hotels, and luxury villas across Pune.</p>
+            <div class="overview-highlights">
+              <div class="overview-point">
+                <span class="point-icon">✓</span>
+                <div>
+                  <b>Certified Food Grade SS 304:</b>
+                  <span>Sanitary stainless steel cabins with removable shelves for effortless deep sanitization.</span>
+                </div>
+              </div>
+              <div class="overview-point">
+                <span class="point-icon">✓</span>
+                <div>
+                  <b>Vertical Bi-Parting Doors:</b>
+                  <span>Space-saving counterweighted bi-parting doors slide smoothly without encroaching hallway area.</span>
+                </div>
+              </div>
+              <div class="overview-point">
+                <span class="point-icon">✓</span>
+                <div>
+                  <b>Compact Hoistway Footprint:</b>
+                  <span>Requires minimal floor space, zero pit excavation, and no machine room.</span>
+                </div>
+              </div>
+              <div class="overview-point">
+                <span class="point-icon">✓</span>
+                <div>
+                  <b>Multi-Tier Microprocessor Call:</b>
+                  <span>Illuminated push-button call stations on every landing with arrival chimes and door interlocks.</span>
+                </div>
+              </div>
+            </div>
+            <div class="overview-actions">
+              <a class="btn btn-primary" href="contact.html?product=dumbwaiter#quote">Request Site Survey &amp; Quote <span>↗</span></a>
+              <a class="btn btn-secondary" href="tel:+919730496789">Call: +91 97304 96789</a>
             </div>
           </div>
         </div>
@@ -258,8 +312,7 @@
         <div class="related-grid-3">
           <a href="product-passenger.html" class="related-card">
             <div class="related-img">
-              <img src="https://media.istockphoto.com/id/523783327/photo/administrative-workers-smiling-in-elevator.jpg?s=170667a&w=0&k=20&c=rnMBOjRauPWeAwKF8XWBetefYHIlkX_GxK6dknkR7TA="
-                alt="Passenger Elevators">
+              <img loading="lazy" src="images/passengerelevator.png" alt="Passenger Elevators">
             </div>
             <div class="related-body">
               <h4>Passenger Elevators</h4>
@@ -354,7 +407,7 @@
     </div>
     <div class="container footer-bottom">
       <span>@<span data-year>2026</span> BP LIFTS. All rights reserved.</span>
-      <span>Developed by MindAxis Innovation Pvt. Ltd.</span>
+      <span>Developed by <a href="https://mindaxisinnovation.com/" target="_blank" rel="noopener noreferrer">MindAxis Innovation Pvt. Ltd.</a></span>
     </div>
   </footer>
 

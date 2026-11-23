@@ -17,32 +17,39 @@
   <div class="topbar">
     <div class="container topbar-inner">
       <div class="topbar-track" aria-label="Contact details">
-        <span class="topbar-item">☎ <b>Call:</b> <a href="tel:+919730496789">+91 97304 96789</a> / <a href="tel:+919370250537">+91 93702 50537</a></span>
-        <span class="topbar-item">✉ <b>Email:</b> <a href="mailto:bpliftspune@gmail.com">bpliftspune@gmail.com</a></span>
-        <span class="topbar-item">📍 <b>Location:</b> Karvenagar, Pune - 411052</span>
-        <span class="topbar-item">🏢 <b>500+ Lifts across Pune &amp; Still Growing</b> · 24 Years Experience</span>
-        <span class="topbar-item">☎ <b>Call:</b> <a href="tel:+919730496789">+91 97304 96789</a> / <a href="tel:+919370250537">+91 93702 50537</a></span>
-        <span class="topbar-item">✉ <b>Email:</b> <a href="mailto:bpliftspune@gmail.com">bpliftspune@gmail.com</a></span>
-        <span class="topbar-item">📍 <b>Location:</b> Karvenagar, Pune - 411052</span>
-        <span class="topbar-item">🏢 <b>500+ Lifts across Pune &amp; Still Growing</b> · 24 Years Experience</span>
+        <div class="topbar-item topbar-phone">
+          <span class="topbar-icon">☎</span>
+          <a href="tel:+919730496789" class="topbar-link" title="Call BP LIFTS">
+            <span class="phone-full">+91 97304 96789</span>
+            <span class="phone-compact">97304 96789</span>
+          </a>
+          <span class="topbar-sep">/</span>
+          <a href="tel:+919370250537" class="topbar-link" title="Call BP LIFTS Alternate">
+            <span class="phone-full">+91 93702 50537</span>
+            <span class="phone-compact">93702 50537</span>
+          </a>
+        </div>
+        <div class="topbar-item topbar-email">
+          <span class="topbar-icon">✉</span>
+          <a href="mailto:bpliftspune@gmail.com" class="topbar-link" title="Email BP LIFTS">bpliftspune@gmail.com</a>
+        </div>
+        <div class="topbar-item topbar-location">
+          <span class="topbar-icon">📍</span>
+          <span class="loc-full">Karvenagar, Pune - 411052</span>
+          <span class="loc-short">Pune</span>
+        </div>
       </div>
     </div>
   </div>
 
   <!-- HEADER & NAVIGATION -->
   <header class="site-header" id="siteHeader">
-    <div class="container nav-wrap header-inner">
+    <div class="container nav-wrap">
       <a class="brand" href="index.html" aria-label="BP LIFTS home">
         <img src="images/bplogo.jpeg" alt="BP LIFTS Logo" class="site-logo">
       </a>
-
-      <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation menu" aria-expanded="false">
-        <span></span>
-        <span></span>
-        <span></span>
-      </button>
-
-      <nav class="nav-links" id="navLinks" aria-label="Main Navigation">
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+      <nav class="nav-links" id="navLinks" aria-label="Main navigation">
         <a href="index.html" data-page="home">Home</a>
         <a href="about.html" data-page="about">About Us</a>
 
@@ -65,7 +72,6 @@
         </div>
 
         <a href="services.html" data-page="services">Our Services</a>
-
         <a href="contact.html" data-page="contact">Contact Us</a>
         <a class="btn btn-primary" href="contact.html?product=passenger#quote">Get a Quote <span>↗</span></a>
       </nav>
@@ -79,10 +85,13 @@
       <div class="container">
         <div class="product-hero-inner">
           <div class="product-hero-info">
-            <div class="crumb"><a href="index.html">Home</a> / <a href="products.html">Our Products</a> / Passenger Elevators</div>
+            <div class="crumb"><a href="index.html">Home</a> / <a href="products.html">Our Products</a> / Passenger
+              Elevators</div>
             <h1>Passenger Elevators: <span class="shimmer">Comfort, Speed &amp; Safety</span></h1>
             <p class="product-hero-desc">
-              Engineered with energy-efficient permanent magnet gearless (PMSM) drives and closed-loop V3F vector controllers. Delivering whisper-quiet ride comfort, micro-leveling floor accuracy, and aesthetic cabin finishes for residential complexes, commercial offices, and high-rise developments across Pune.
+              Engineered with energy-efficient permanent magnet gearless (PMSM) drives and closed-loop V3F vector
+              controllers. Delivering whisper-quiet ride comfort, micro-leveling floor accuracy, and aesthetic cabin
+              finishes for residential complexes, commercial offices, and high-rise developments across Pune.
             </p>
 
             <div class="hero-specs-strip">
@@ -100,13 +109,63 @@
               </div>
             </div>
           </div>
+        </div>
+      </div>
+    </section>
 
-          <div class="product-hero-visual">
-            <img src="https://media.istockphoto.com/id/523783327/photo/administrative-workers-smiling-in-elevator.jpg?s=170667a&w=0&k=20&c=rnMBOjRauPWeAwKF8XWBetefYHIlkX_GxK6dknkR7TA="
-              alt="BP LIFTS Passenger Elevator Interior">
-            <div class="visual-hud-overlay">
-              <span class="visual-hud-tag">▲ High-Rise &amp; Low-Rise Ready</span>
-              <span>IS 14665 &amp; Pune Lift Act Certified</span>
+    <!-- PRODUCT SHOWCASE OVERVIEW (Image on one side, short info on other) -->
+    <section class="section product-overview-section" id="overview">
+      <div class="container">
+        <div class="product-overview-grid">
+          <div class="product-overview-media reveal-card reveal-from-left">
+            <div class="product-overview-img-wrap">
+              <img loading="lazy" src="images/passengerelevator.png" alt="BP LIFTS Passenger Elevator Interior">
+              <div class="visual-hud-overlay">
+                <span class="visual-hud-tag">▲ High-Rise &amp; Low-Rise Ready</span>
+                <span>IS 14665 &amp; Pune Lift Act Certified</span>
+              </div>
+            </div>
+          </div>
+          <div class="product-overview-info reveal-card reveal-from-right">
+            <div class="eyebrow"><span class="eyebrow-dot"></span> Product Overview</div>
+            <h2>Quiet, Reliable &amp; Energy-Efficient Vertical Mobility</h2>
+            <p class="overview-lead">A totally enclosed, whisper-quiet lift car engineered for residential societies,
+              commercial complexes, and modern high-rises across Pune.</p>
+            <div class="overview-highlights">
+              <div class="overview-point">
+                <span class="point-icon">✓</span>
+                <div>
+                  <b>PMSM Gearless Traction:</b>
+                  <span>Up to 40% power savings with whisper-quiet, vibration-free travel.</span>
+                </div>
+              </div>
+              <div class="overview-point">
+                <span class="point-icon">✓</span>
+                <div>
+                  <b>Advanced Safety (ARD):</b>
+                  <span>Automatic rescue device brings passengers smoothly to the nearest floor during power
+                    failures.</span>
+                </div>
+              </div>
+              <div class="overview-point">
+                <span class="point-icon">✓</span>
+                <div>
+                  <b>Micro-Leveling VVVF Doors:</b>
+                  <span>+/- 2mm floor leveling accuracy with multi-beam infrared safety curtains.</span>
+                </div>
+              </div>
+              <div class="overview-point">
+                <span class="point-icon">✓</span>
+                <div>
+                  <b>Certified Compliance:</b>
+                  <span>100% compliant with IS 14665 standards and Maharashtra Lift Inspectorate rules.</span>
+                </div>
+              </div>
+            </div>
+            <div class="overview-actions">
+              <a class="btn btn-primary" href="contact.html?product=passenger#quote">Request Site Survey &amp; Quote
+                <span>↗</span></a>
+              <a class="btn btn-secondary" href="tel:+919730496789">Call: +91 97304 96789</a>
             </div>
           </div>
         </div>
@@ -119,32 +178,37 @@
         <div class="section-head">
           <div class="eyebrow">Core Technology</div>
           <h2>Precision Engineering Built for Daily Traffic</h2>
-          <p>Every BP LIFTS passenger elevator combines high-grade synchronous traction, intelligent microprocessor dispatch, and multi-redundant safety features to deliver an effortless passenger experience.</p>
+          <p>Every BP LIFTS passenger elevator combines high-grade synchronous traction, intelligent microprocessor
+            dispatch, and multi-redundant safety features to deliver an effortless passenger experience.</p>
         </div>
 
         <div class="features-grid-4">
           <div class="feature-card">
             <div class="feature-icon-wrap">⚡</div>
             <h3>Gearless PMSM Efficiency</h3>
-            <p>Permanent Magnet Synchronous Motors consume up to 40% less electrical power than conventional geared drives, requiring zero motor gear oil and generating negligible heat.</p>
+            <p>Permanent Magnet Synchronous Motors consume up to 40% less electrical power than conventional geared
+              drives, requiring zero motor gear oil and generating negligible heat.</p>
           </div>
 
           <div class="feature-card">
             <div class="feature-icon-wrap">🛡️</div>
             <h3>Automatic Rescue Device (ARD)</h3>
-            <p>In the event of a MSEB power disruption, the built-in ARD system automatically rescues passengers by moving smoothly to the nearest floor and opening the doors automatically.</p>
+            <p>In the event of a MSEB power disruption, the built-in ARD system automatically rescues passengers by
+              moving smoothly to the nearest floor and opening the doors automatically.</p>
           </div>
 
           <div class="feature-card">
             <div class="feature-icon-wrap">🚪</div>
             <h3>Micro-Leveling &amp; VVVF Doors</h3>
-            <p>Variable frequency door operators with multi-beam infrared light curtains ensure smooth, whisper-quiet door operation with zero stumbling hazards (+/- 2mm floor leveling accuracy).</p>
+            <p>Variable frequency door operators with multi-beam infrared light curtains ensure smooth, whisper-quiet
+              door operation with zero stumbling hazards (+/- 2mm floor leveling accuracy).</p>
           </div>
 
           <div class="feature-card">
             <div class="feature-icon-wrap">🏢</div>
             <h3>MRL &amp; MR Options</h3>
-            <p>Available in Machine-Room-Less (MRL) design to save valuable roof space for penthouses, or traditional overhead machine rooms for high-traffic commercial towers.</p>
+            <p>Available in Machine-Room-Less (MRL) design to save valuable roof space for penthouses, or traditional
+              overhead machine rooms for high-traffic commercial towers.</p>
           </div>
         </div>
       </div>
@@ -156,7 +220,8 @@
         <div class="section-head">
           <div class="eyebrow">Aesthetic Finishes</div>
           <h2>Tailored Cabin Interiors for Every Architecture</h2>
-          <p>Choose from an exclusive selection of architectural stainless steel textures, panoramic glass walls, ambient cove lighting, and durable flooring options.</p>
+          <p>Choose from an exclusive selection of architectural stainless steel textures, panoramic glass walls,
+            ambient cove lighting, and durable flooring options.</p>
         </div>
 
         <div class="finishes-grid-4">
@@ -164,7 +229,8 @@
             <div class="finish-media finish-ss">🏢</div>
             <div class="finish-body">
               <h4>Hairline Brushed SS</h4>
-              <p>Timeless Grade 304 satin hairline stainless steel with anti-fingerprint coating. Perfect for modern residential buildings.</p>
+              <p>Timeless Grade 304 satin hairline stainless steel with anti-fingerprint coating. Perfect for modern
+                residential buildings.</p>
             </div>
           </div>
 
@@ -172,7 +238,8 @@
             <div class="finish-media finish-gold">✨</div>
             <div class="finish-body">
               <h4>Titanium Gold Mirror</h4>
-              <p>Premium PVD titanium gold etched panels creating an opulent ambience for luxury hotel lobbies and upscale residences.</p>
+              <p>Premium PVD titanium gold etched panels creating an opulent ambience for luxury hotel lobbies and
+                upscale residences.</p>
             </div>
           </div>
 
@@ -180,7 +247,8 @@
             <div class="finish-media finish-glass">🪟</div>
             <div class="finish-body">
               <h4>Panoramic Glass Cabin</h4>
-              <p>Curved or flat laminated safety glass panels providing sweeping external views for commercial malls and atriums.</p>
+              <p>Curved or flat laminated safety glass panels providing sweeping external views for commercial malls and
+                atriums.</p>
             </div>
           </div>
 
@@ -188,7 +256,8 @@
             <div class="finish-media finish-wood">🪵</div>
             <div class="finish-body">
               <h4>Wooden Architectural Laminate</h4>
-              <p>Fire-retardant architectural wood grain laminates combined with hairline stainless accents for warm, natural interiors.</p>
+              <p>Fire-retardant architectural wood grain laminates combined with hairline stainless accents for warm,
+                natural interiors.</p>
             </div>
           </div>
         </div>
@@ -202,26 +271,36 @@
           <div class="planning-card">
             <h3><span class="icon">📐</span> Civil Shaft &amp; Structural Guidelines</h3>
             <ul class="guidelines-list">
-              <li><span class="check">✓</span> <b>Vertical Plumb Shaft:</b> The lift hoistway must be true and vertical with maximum plumb deviation within +/- 25mm over entire height.</li>
-              <li><span class="check">✓</span> <b>Waterproof Pit:</b> Pit base must be 100% waterproof concrete, dry, clean, and capable of withstanding dynamic buffer impact reactions.</li>
-              <li><span class="check">✓</span> <b>RCC Machine Room / MRL Wall:</b> Hoistway walls must be solid concrete or RCC lintel beams at 2000mm vertical intervals for bracket fastening.</li>
-              <li><span class="check">✓</span> <b>Ventilation Louvers:</b> Provide adequate ventilation openings at the top of the shaft (minimum 1% of shaft cross-sectional area).</li>
+              <li><span class="check">✓</span> <b>Vertical Plumb Shaft:</b> The lift hoistway must be true and vertical
+                with maximum plumb deviation within +/- 25mm over entire height.</li>
+              <li><span class="check">✓</span> <b>Waterproof Pit:</b> Pit base must be 100% waterproof concrete, dry,
+                clean, and capable of withstanding dynamic buffer impact reactions.</li>
+              <li><span class="check">✓</span> <b>RCC Machine Room / MRL Wall:</b> Hoistway walls must be solid concrete
+                or RCC lintel beams at 2000mm vertical intervals for bracket fastening.</li>
+              <li><span class="check">✓</span> <b>Ventilation Louvers:</b> Provide adequate ventilation openings at the
+                top of the shaft (minimum 1% of shaft cross-sectional area).</li>
             </ul>
             <div class="planning-callout">
-              <b>Architectural Assistance:</b> Our engineering team provides detailed 2D AutoCAD shaft layout drawings and structural reaction load schedules upon site review.
+              <b>Architectural Assistance:</b> Our engineering team provides detailed 2D AutoCAD shaft layout drawings
+              and structural reaction load schedules upon site review.
             </div>
           </div>
 
           <div class="planning-card">
             <h3><span class="icon">🛡️</span> Multi-Layer Passenger Safety Standards</h3>
             <ul class="guidelines-list">
-              <li><span class="check">✓</span> <b>Automatic Rescue Device (ARD):</b> Dedicated dry-battery backup system automatically brings the cab to nearest landing in power outages.</li>
-              <li><span class="check">✓</span> <b>Full-Height Infrared Curtain:</b> 128-beam light curtain detects passengers or objects before door contact, reopening instantly.</li>
-              <li><span class="check">✓</span> <b>Bi-directional Overspeed Governor:</b> Mechanical safety gear wedges car firmly to guide rails if downward speed exceeds limits.</li>
-              <li><span class="check">✓</span> <b>Hands-Free Intercom &amp; Alarm:</b> Emergency passenger communication linked directly to building security and BP LIFTS 24/7 squad.</li>
+              <li><span class="check">✓</span> <b>Automatic Rescue Device (ARD):</b> Dedicated dry-battery backup system
+                automatically brings the cab to nearest landing in power outages.</li>
+              <li><span class="check">✓</span> <b>Full-Height Infrared Curtain:</b> 128-beam light curtain detects
+                passengers or objects before door contact, reopening instantly.</li>
+              <li><span class="check">✓</span> <b>Bi-directional Overspeed Governor:</b> Mechanical safety gear wedges
+                car firmly to guide rails if downward speed exceeds limits.</li>
+              <li><span class="check">✓</span> <b>Hands-Free Intercom &amp; Alarm:</b> Emergency passenger communication
+                linked directly to building security and BP LIFTS 24/7 squad.</li>
             </ul>
             <div class="planning-callout">
-              <b>Government Certification:</b> All installations are certified by the Government Electrical Inspectorate / Lift Inspector Pune before commissioning.
+              <b>Government Certification:</b> All installations are certified by the Government Electrical Inspectorate
+              / Lift Inspector Pune before commissioning.
             </div>
           </div>
         </div>
@@ -234,7 +313,8 @@
         <div class="cta-band">
           <div>
             <h2>Plan Your Passenger Elevator with BP LIFTS</h2>
-            <p>Schedule a complimentary on-site shaft inspection in Karvenagar, Kothrud, Baner, Wakad, Viman Nagar, or anywhere across Pune.</p>
+            <p>Schedule a complimentary on-site shaft inspection in Karvenagar, Kothrud, Baner, Wakad, Viman Nagar, or
+              anywhere across Pune.</p>
           </div>
           <div class="cta-actions">
             <a class="btn-cta-primary" href="contact.html?product=passenger#quote">Request Site Survey &amp; Quote ↗</a>
@@ -252,13 +332,15 @@
         <div class="section-head">
           <div class="eyebrow">Elevator Portfolio</div>
           <h2>Explore Other BP LIFTS Solutions</h2>
-          <p>Discover our specialized vertical transportation range for industrial, healthcare, and residential installations.</p>
+          <p>Discover our specialized vertical transportation range for industrial, healthcare, and residential
+            installations.</p>
         </div>
 
         <div class="related-grid-3">
           <a href="product-home.html" class="related-card">
             <div class="related-img">
-              <img src="https://tse1.mm.bing.net/th/id/OIP.SI5IVNrHRQ_gCzKectjDCgHaJ4?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" alt="Home Elevators">
+              <img src="https://tse1.mm.bing.net/th/id/OIP.SI5IVNrHRQ_gCzKectjDCgHaJ4?r=0&rs=1&pid=ImgDetMain&o=7&rm=3"
+                alt="Home Elevators">
             </div>
             <div class="related-body">
               <h4>Home Elevators</h4>
@@ -269,7 +351,9 @@
 
           <a href="product-goods.html" class="related-card">
             <div class="related-img">
-              <img src="https://5.imimg.com/data5/SELLER/Default/2024/11/467856465/HE/YP/LT/126254231/commercial-goods-lift-1000x1000.jpg" alt="Goods Elevators">
+              <img
+                src="https://5.imimg.com/data5/SELLER/Default/2024/11/467856465/HE/YP/LT/126254231/commercial-goods-lift-1000x1000.jpg"
+                alt="Goods Elevators">
             </div>
             <div class="related-body">
               <h4>Goods Elevators</h4>
@@ -304,7 +388,8 @@
         <p>Satisfying customer need is our operating ideology. An established name for 24 years maintaining over 500
           successful elevators across Pune with 100% component inspection &amp; prompt after-sales service.</p>
         <div class="footer-review-box">
-          <a href="https://maps.google.com/?q=BP+LIFTS+Karvenagar+Pune" target="_blank" rel="noopener noreferrer" class="footer-google-review" title="Review BP LIFTS on Google">
+          <a href="https://maps.google.com/?q=BP+LIFTS+Karvenagar+Pune" target="_blank" rel="noopener noreferrer"
+            class="footer-google-review" title="Review BP LIFTS on Google">
             <span class="review-stars">★★★★★</span>
             <span class="review-text">Review Us on Google Business</span>
             <span class="review-arrow">↗</span>
@@ -344,23 +429,28 @@
             src="https://maps.google.com/maps?q=Karvenagar+Pune+411052&t=&z=14&ie=UTF8&iwloc=&output=embed"
             loading="lazy" allowfullscreen=""></iframe>
         </div>
-        <a href="https://maps.google.com/?q=Karvenagar+Pune+411052" target="_blank" rel="noopener noreferrer" class="footer-map-link">
+        <a href="https://maps.google.com/?q=Karvenagar+Pune+411052" target="_blank" rel="noopener noreferrer"
+          class="footer-map-link">
           🗺 Open in Google Maps ↗
         </a>
       </div>
     </div>
     <div class="container footer-bottom">
       <span>@<span data-year>2026</span> BP LIFTS. All rights reserved.</span>
-      <span>Developed by MindAxis Innovation Pvt. Ltd.</span>
+      <span>Developed by <a href="https://mindaxisinnovation.com/" target="_blank" rel="noopener noreferrer">MindAxis Innovation Pvt. Ltd.</a></span>
     </div>
   </footer>
 
   <!-- FLOATING ACTION BUTTONS (WHATSAPP, CALL, SCROLL TO TOP) -->
   <div class="floating-action-group" aria-label="Quick contact and navigation">
-    <a href="https://wa.me/919730496789?text=Hello%20BP%20LIFTS%2C%20I%20would%20like%20to%20enquire%20about%20elevator%20services." target="_blank" rel="noopener noreferrer" class="float-btn float-whatsapp" title="WhatsApp: +91 97304 96789"
+    <a href="https://wa.me/919730496789?text=Hello%20BP%20LIFTS%2C%20I%20would%20like%20to%20enquire%20about%20elevator%20services."
+      target="_blank" rel="noopener noreferrer" class="float-btn float-whatsapp" title="WhatsApp: +91 97304 96789"
       aria-label="WhatsApp BP LIFTS">
       <span class="float-icon">
-        <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"/></svg>
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+          <path
+            d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z" />
+        </svg>
       </span>
       <span class="float-tooltip">WhatsApp: +91 97304 96789</span>
     </a>

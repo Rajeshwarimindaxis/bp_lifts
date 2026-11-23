@@ -49,6 +49,14 @@ document.addEventListener("DOMContentLoaded", () => {
         if (btn) btn.setAttribute("aria-expanded", "false");
       });
     }
+    // Also close mobile navigation drawer if user taps outside header
+    if (nav && nav.classList.contains("open") && !e.target.closest("#siteHeader")) {
+      nav.classList.remove("open");
+      if (toggle) {
+        toggle.setAttribute("aria-expanded", "false");
+        toggle.textContent = "☰";
+      }
+    }
   });
 
   // Close dropdown on Escape key
@@ -59,8 +67,33 @@ document.addEventListener("DOMContentLoaded", () => {
         const btn = d.querySelector(".nav-dropdown-toggle");
         if (btn) btn.setAttribute("aria-expanded", "false");
       });
+      if (nav && nav.classList.contains("open")) {
+        nav.classList.remove("open");
+        if (toggle) {
+          toggle.setAttribute("aria-expanded", "false");
+          toggle.textContent = "☰";
+        }
+      }
     }
   });
+
+  // Auto-reset mobile menu state on window resize past tablet breakpoint
+  window.addEventListener("resize", () => {
+    if (window.innerWidth > 920) {
+      if (nav && nav.classList.contains("open")) {
+        nav.classList.remove("open");
+        if (toggle) {
+          toggle.setAttribute("aria-expanded", "false");
+          toggle.textContent = "☰";
+        }
+      }
+      dropdowns.forEach(d => {
+        d.classList.remove("dropdown-open");
+        const btn = d.querySelector(".nav-dropdown-toggle");
+        if (btn) btn.setAttribute("aria-expanded", "false");
+      });
+    }
+  }, { passive: true });
 
   const backTop = document.querySelector(".back-top");
   if (backTop) {

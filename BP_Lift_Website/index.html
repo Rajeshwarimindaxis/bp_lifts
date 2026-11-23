@@ -17,34 +17,47 @@
   <div class="topbar">
     <div class="container topbar-inner">
       <div class="topbar-track" aria-label="Contact details">
-        <span class="topbar-item">☎ <b>Call:</b> <a href="tel:+919730496789">+91 97304 96789</a> / <a href="tel:+919370250537">+91 93702 50537</a></span>
-        <span class="topbar-item">✉ <b>Email:</b> <a href="mailto:bpliftspune@gmail.com">bpliftspune@gmail.com</a></span>
-        <span class="topbar-item">📍 <b>Location:</b> Karvenagar, Pune - 411052</span>
-        <span class="topbar-item">🏢 <b>500+ Lifts across Pune &amp; Still Growing</b> · 24 Years Experience</span>
-        <span class="topbar-item">☎ <b>Call:</b> <a href="tel:+919730496789">+91 97304 96789</a> / <a href="tel:+919370250537">+91 93702 50537</a></span>
-        <span class="topbar-item">✉ <b>Email:</b> <a href="mailto:bpliftspune@gmail.com">bpliftspune@gmail.com</a></span>
-        <span class="topbar-item">📍 <b>Location:</b> Karvenagar, Pune - 411052</span>
-        <span class="topbar-item">🏢 <b>500+ Lifts across Pune &amp; Still Growing</b> · 24 Years Experience</span>
+        <div class="topbar-item topbar-phone">
+          <span class="topbar-icon">☎</span>
+          <a href="tel:+919730496789" class="topbar-link" title="Call BP LIFTS">
+            <span class="phone-full">+91 97304 96789</span>
+            <span class="phone-compact">97304 96789</span>
+          </a>
+          <span class="topbar-sep">/</span>
+          <a href="tel:+919370250537" class="topbar-link" title="Call BP LIFTS Alternate">
+            <span class="phone-full">+91 93702 50537</span>
+            <span class="phone-compact">93702 50537</span>
+          </a>
+        </div>
+        <div class="topbar-item topbar-email">
+          <span class="topbar-icon">✉</span>
+          <a href="mailto:bpliftspune@gmail.com" class="topbar-link" title="Email BP LIFTS">bpliftspune@gmail.com</a>
+        </div>
+        <div class="topbar-item topbar-location">
+          <span class="topbar-icon">📍</span>
+          <span class="loc-full">Karvenagar, Pune - 411052</span>
+          <span class="loc-short">Pune</span>
+        </div>
       </div>
     </div>
   </div>
 
   <!-- MAIN HEADER (NAVBAR - POINT 2) -->
-  <header class="site-header">
+  <header class="site-header" id="siteHeader">
     <div class="container nav-wrap">
-      <a class="brand" href="index.html" aria-label="BP LIFTS Home">
+      <a class="brand" href="index.html" aria-label="BP LIFTS home">
         <img src="images/bplogo.jpeg" alt="BP LIFTS Logo" class="site-logo">
       </a>
-      <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
-      <nav class="nav-links" aria-label="Main navigation">
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+      <nav class="nav-links" id="navLinks" aria-label="Main navigation">
         <a href="index.html" data-page="home" class="active">Home</a>
         <a href="about.html" data-page="about">About Us</a>
 
-        <!-- OUR PRODUCTS DROPDOWN (POINT 10 & 22) -->
+        <!-- OUR PRODUCTS DROPDOWN -->
         <div class="nav-dropdown">
           <a href="products.html" class="nav-dropdown-toggle" data-page="products" aria-haspopup="true"
             aria-expanded="false">
-            Product <span class="dropdown-arrow">▾</span>
+            Our Products <span class="dropdown-arrow">▾</span>
           </a>
           <div class="dropdown-menu" role="menu">
             <a href="products.html" class="dropdown-all">All Products <span>→</span></a>
@@ -69,20 +82,24 @@
 
     <!-- HERO SECTION (POINT 7: CENTERED H1, OTHER DATA VISIBLE, NO BUTTON, NO VIDEO, BACKGROUND SLIDER) -->
     <section class="hero" id="homeHero">
-      <!-- Background Slider Images -->
-      <div class="hero-bg-slider" aria-hidden="true">
-        <div class="hero-slide active" style="background-image: url('images/homebg.png');"></div>
-        <div class="hero-slide" style="background-image: url('images/aboutbg.png');"></div>
-        <div class="hero-slide" style="background-image: url('images/ProductsBg.png');"></div>
-        <div class="hero-slide" style="background-image: url('images/servicesbg.png');"></div>
+      <!-- Background Slider Images (Exclusive Premium Hero Banners) -->
+      <div class="hero-bg-slider" id="heroBgSlider" aria-hidden="true">
+        <div class="hero-slide active" style="background-image: url('images/home_hero_1.jpg');"></div>
+        <div class="hero-slide" style="background-image: url('images/home_hero_2.jpg');"></div>
+        <div class="hero-slide" style="background-image: url('images/home_hero_3.jpg');"></div>
+        <div class="hero-slide" style="background-image: url('images/home_hero_4.jpg');"></div>
       </div>
       <div class="hero-overlay"></div>
+      <div class="hero-slider-progress" aria-hidden="true"><div class="hero-slider-bar" id="heroSliderBar"></div></div>
 
       <div class="container hero-grid">
         <div class="hero-content">
-          <div class="hero-eyebrow reveal-fade-up"><span class="eyebrow-dot"></span> Pune’s Trusted Elevator Engineering Since 2000</div>
+          <div class="hero-eyebrow reveal-fade-up"><span class="eyebrow-dot"></span> Pune’s Trusted Elevator Engineering
+            Since 2000</div>
           <h1 class="reveal-fade-up">Great Companies Are Built On <span class="hero-shimmer">Great Products.</span></h1>
-          <p class="reveal-fade-up">Satisfying customer need is not just a statement at BP LIFTS, but it is our operating ideology. For 24 years, we have delivered advanced vertical mobility solutions engineered for comfort, speed, and uncompromising safety across Pune.</p>
+          <p class="reveal-fade-up">Satisfying customer need is not just a statement at BP LIFTS, but it is our
+            operating ideology. For 24 years, we have delivered advanced vertical mobility solutions engineered for
+            comfort, speed, and uncompromising safety across Pune.</p>
           <div class="hero-trust-chips reveal-fade-up">
             <span class="trust-chip">✓ 500+ Active Lifts in Pune</span>
             <span class="trust-chip">✓ 24 Years Experience</span>
@@ -157,98 +174,112 @@
             across Pune.</p>
         </div>
 
-        <div class="services-grid-home">
-          <!-- 1. ELEVATOR REPAIRS (Coming from LEFT) -->
-          <article class="service-box service-summary-card reveal-card reveal-from-left">
-            <div class="service-card-media">
-              <img loading="lazy" src="images/elevator_repair.jpg" alt="BP LIFTS Elevator Repairs & Diagnostics Pune">
-              <span class="service-badge">24/7 Breakdown</span>
-              <div class="service-box-icon" aria-hidden="true">🔧</div>
-            </div>
-            <div class="service-card-body">
-              <div class="service-card-head">
+        <!-- 3D ARCHED COVERFLOW SERVICES CAROUSEL (REFERENCE MATCH) -->
+        <div class="services-3d-wrapper" id="services3DWrapper">
+          <div class="services-3d-stage" id="services3DStage">
+
+            <!-- 1. Elevator Repairs -->
+            <article class="service-cover-card" data-index="0">
+              <div class="service-cover-bg">
+                <img loading="lazy" src="images/elevator_repair_raw.jpg" alt="BP LIFTS Elevator Repairs & Diagnostics Pune">
+              </div>
+              <div class="service-cover-overlay"></div>
+              <span class="service-cover-badge">24/7 Breakdown</span>
+              <div class="service-cover-content">
                 <h3>Elevator Repairs</h3>
-                <p>Rapid fault troubleshooting, motor and V3F drive diagnostics, and quick component replacement to
-                  eliminate building downtime.</p>
+                <p>Rapid fault troubleshooting, motor &amp; V3F drive diagnostics, and quick component replacement.</p>
+                <a href="services.html#repair" class="service-cover-link">EXPLORE SERVICE <span>→</span></a>
               </div>
-              <div class="service-card-tags">
-                <span class="service-tag">✓ Fast Callback Squads</span>
-                <span class="service-tag">✓ 100% Tested Spares</span>
-              </div>
-              <a class="text-link" href="services.html#repair">Read about repairs <span>→</span></a>
-            </div>
-          </article>
+            </article>
 
-          <!-- 2. ANNUAL MAINTENANCE (Coming from RIGHT) -->
-          <article class="service-box service-summary-card reveal-card reveal-from-right"
-            style="--reveal-delay: 0.12s;">
-            <div class="service-card-media">
-              <img loading="lazy"
-                src="https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=800&q=80"
-                alt="BP LIFTS Annual Maintenance Contracts Pune">
-              <span class="service-badge">Routine Preventive</span>
-              <div class="service-box-icon" aria-hidden="true">🛡️</div>
-            </div>
-            <div class="service-card-body">
-              <div class="service-card-head">
+            <!-- 2. Annual Maintenance (AMC) -->
+            <article class="service-cover-card" data-index="1">
+              <div class="service-cover-bg">
+                <img loading="lazy" src="images/annual maintainance.png" alt="BP LIFTS Annual Maintenance Contracts Pune">
+              </div>
+              <div class="service-cover-overlay"></div>
+              <span class="service-cover-badge">Routine Preventive</span>
+              <div class="service-cover-content">
                 <h3>Annual Maintenance (AMC)</h3>
-                <p>Comprehensive &amp; Non-Comprehensive AMC contracts keeping 500+ active elevators running safely and
-                  reliably across Pune.</p>
+                <p>Comprehensive &amp; Non-Comprehensive AMC keeping 500+ active elevators safe across Pune.</p>
+                <a href="services.html#maintenance" class="service-cover-link">EXPLORE SERVICE <span>→</span></a>
               </div>
-              <div class="service-card-tags">
-                <span class="service-tag">✓ Monthly Lubrication &amp; Audits</span>
-                <span class="service-tag">✓ 500+ Active Lifts</span>
-              </div>
-              <a class="text-link" href="services.html#maintenance">Explore AMC packages <span>→</span></a>
-            </div>
-          </article>
+            </article>
 
-          <!-- 3. MODERNIZATION / UPGRADATION (Coming from LEFT) -->
-          <article class="service-box service-summary-card reveal-card reveal-from-left" style="--reveal-delay: 0.05s;">
-            <div class="service-card-media">
-              <img loading="lazy"
-                src="https://images.unsplash.com/photo-1511818966892-d7d671e672a2?auto=format&fit=crop&w=800&q=80"
-                alt="Elevator Modernization & Cabin Upgrades Pune">
-              <span class="service-badge">Smart Upgrades</span>
-              <div class="service-box-icon" aria-hidden="true">⚡</div>
-            </div>
-            <div class="service-card-body">
-              <div class="service-card-head">
+            <!-- 3. Modernization / Upgrades -->
+            <article class="service-cover-card" data-index="2">
+              <div class="service-cover-bg">
+                <img loading="lazy"
+                  src="https://images.unsplash.com/photo-1511818966892-d7d671e672a2?auto=format&fit=crop&w=800&q=80"
+                  alt="Elevator Modernization & Cabin Upgrades Pune">
+              </div>
+              <div class="service-cover-overlay"></div>
+              <span class="service-cover-badge">Smart Upgrades</span>
+              <div class="service-cover-content">
                 <h3>Modernization / Upgrades</h3>
-                <p>Replace outdated relay panels with modern energy-saving V3F controllers, designer SS cabins, and
-                  ambient LED fixtures.</p>
+                <p>Replace outdated relay panels with modern energy-saving V3F controllers and luxury SS cabins.</p>
+                <a href="services.html#modernization" class="service-cover-link">EXPLORE SERVICE <span>→</span></a>
               </div>
-              <div class="service-card-tags">
-                <span class="service-tag">✓ Energy-Saving V3F Drives</span>
-                <span class="service-tag">✓ Luxury Cabin Makeovers</span>
-              </div>
-              <a class="text-link" href="services.html#modernization">View modernization <span>→</span></a>
-            </div>
-          </article>
+            </article>
 
-          <!-- 4. NEW INSTALLATIONS (Coming from RIGHT) -->
-          <article class="service-box service-summary-card reveal-card reveal-from-right"
-            style="--reveal-delay: 0.16s;">
-            <div class="service-card-media">
-              <img loading="lazy"
-                src="https://5.imimg.com/data5/SELLER/Default/2025/7/525379591/TI/PP/DL/19271002/elevator-installation-service-500x500.jpg"
-                alt="Turnkey Elevator Installation BP LIFTS Pune">
-              <span class="service-badge">Turnkey Erection</span>
-              <div class="service-box-icon" aria-hidden="true">🏗️</div>
-            </div>
-            <div class="service-card-body">
-              <div class="service-card-head">
+            <!-- 4. New Installations -->
+            <article class="service-cover-card" data-index="3">
+              <div class="service-cover-bg">
+                <img loading="lazy" src="images/new_installation.jpg" alt="Turnkey Elevator Installation BP LIFTS Pune">
+              </div>
+              <div class="service-cover-overlay"></div>
+              <span class="service-cover-badge">Turnkey Erection</span>
+              <div class="service-cover-content">
                 <h3>New Installations</h3>
-                <p>Turnkey lift design, custom shaft engineering, precision erection, and official government safety
-                  licensing for all properties.</p>
+                <p>Turnkey lift design, custom shaft engineering, precision erection, and official PWD safety licensing.
+                </p>
+                <a href="services.html#installation" class="service-cover-link">EXPLORE SERVICE <span>→</span></a>
               </div>
-              <div class="service-card-tags">
-                <span class="service-tag">✓ Custom Architectural Fit</span>
-                <span class="service-tag">✓ PWD Inspection &amp; License</span>
+            </article>
+
+            <!-- 5. Safety Audits & PWD Licensing -->
+            <article class="service-cover-card" data-index="4">
+              <div class="service-cover-bg">
+                <img loading="lazy"
+                  src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=800&q=80"
+                  alt="Elevator Safety Audits & Government Licensing Pune">
               </div>
-              <a class="text-link" href="services.html#installation">Plan new installation <span>→</span></a>
+              <div class="service-cover-overlay"></div>
+              <span class="service-cover-badge">PWD Approved</span>
+              <div class="service-cover-content">
+                <h3>Safety Audits &amp; Licensing</h3>
+                <p>Official government lift inspections, statutory load testing, and compliance documentation.</p>
+                <a href="contact.html?req=inspection#quote" class="service-cover-link">EXPLORE SERVICE
+                  <span>→</span></a>
+              </div>
+            </article>
+
+            <!-- 6. 24/7 Rapid Callback Squad -->
+            <article class="service-cover-card" data-index="5">
+              <div class="service-cover-bg">
+                <img loading="lazy" src="images/homeabout.png" alt="24/7 Rapid Callback Squad BP LIFTS Pune">
+              </div>
+              <div class="service-cover-overlay"></div>
+              <span class="service-cover-badge">Immediate Dispatch</span>
+              <div class="service-cover-content">
+                <h3>24/7 Emergency Response</h3>
+                <p>Dedicated rapid-dispatch callback technicians stationed across Pune for instant trapped rescue.</p>
+                <a href="tel:+919730496789" class="service-cover-link">EXPLORE SERVICE <span>→</span></a>
+              </div>
+            </article>
+
+          </div>
+
+          <!-- Pagination & Controls (Matching Reference: < • • ▬ • • >) -->
+          <div class="services-3d-controls">
+            <button type="button" class="services-nav-arrow prev-arrow" id="servicePrevBtn"
+              aria-label="Previous service" title="Previous service">‹</button>
+            <div class="services-dots-track" id="serviceDotsTrack">
+              <!-- Dots rendered dynamically via JS -->
             </div>
-          </article>
+            <button type="button" class="services-nav-arrow next-arrow" id="serviceNextBtn" aria-label="Next service"
+              title="Next service">›</button>
+          </div>
         </div>
 
         <!-- Bottom Action Callout -->
@@ -304,9 +335,7 @@
             <!-- 1. Passenger (Coming from LEFT) -->
             <article class="card reveal-card reveal-from-left">
               <div class="card-img">
-                <img loading="lazy"
-                  src="https://media.istockphoto.com/id/523783327/photo/administrative-workers-smiling-in-elevator.jpg?s=170667a&w=0&k=20&c=rnMBOjRauPWeAwKF8XWBetefYHIlkX_GxK6dknkR7TA="
-                  alt="Passenger Elevators">
+                <img loading="lazy" src="images/passengerelevator.png" alt="Passenger Elevators">
               </div>
               <div class="card-body">
                 <h3>Passenger Elevators</h3>
@@ -490,7 +519,8 @@
         <p>Satisfying customer need is our operating ideology. An established name for 24 years maintaining over 500
           successful elevators across Pune with 100% component inspection &amp; prompt after-sales service.</p>
         <div class="footer-review-box">
-          <a href="https://maps.google.com/?q=BP+LIFTS+Karvenagar+Pune" target="_blank" rel="noopener noreferrer" class="footer-google-review" title="Review BP LIFTS on Google">
+          <a href="https://maps.google.com/?q=BP+LIFTS+Karvenagar+Pune" target="_blank" rel="noopener noreferrer"
+            class="footer-google-review" title="Review BP LIFTS on Google">
             <span class="review-stars">★★★★★</span>
             <span class="review-text">Review Us on Google Business</span>
             <span class="review-arrow">↗</span>
@@ -530,23 +560,29 @@
             src="https://maps.google.com/maps?q=Karvenagar+Pune+411052&t=&z=14&ie=UTF8&iwloc=&output=embed"
             loading="lazy" allowfullscreen=""></iframe>
         </div>
-        <a href="https://maps.google.com/?q=Karvenagar+Pune+411052" target="_blank" rel="noopener noreferrer" class="footer-map-link">
+        <a href="https://maps.google.com/?q=Karvenagar+Pune+411052" target="_blank" rel="noopener noreferrer"
+          class="footer-map-link">
           🗺 Open in Google Maps ↗
         </a>
       </div>
     </div>
     <div class="container footer-bottom">
       <span>@<span data-year>2026</span> BP LIFTS. All rights reserved.</span>
-      <span>Developed by MindAxis Innovation Pvt. Ltd.</span>
+      <span>Developed by <a href="https://mindaxisinnovation.com/" target="_blank" rel="noopener noreferrer">MindAxis
+          Innovation Pvt. Ltd.</a></span>
     </div>
   </footer>
 
   <!-- FLOATING ACTION BUTTONS (WHATSAPP, CALL, SCROLL TO TOP) -->
   <div class="floating-action-group" aria-label="Quick contact and navigation">
-    <a href="https://wa.me/919730496789?text=Hello%20BP%20LIFTS%2C%20I%20would%20like%20to%20enquire%20about%20elevator%20services." target="_blank" rel="noopener noreferrer" class="float-btn float-whatsapp" title="WhatsApp: +91 97304 96789"
+    <a href="https://wa.me/919730496789?text=Hello%20BP%20LIFTS%2C%20I%20would%20like%20to%20enquire%20about%20elevator%20services."
+      target="_blank" rel="noopener noreferrer" class="float-btn float-whatsapp" title="WhatsApp: +91 97304 96789"
       aria-label="WhatsApp BP LIFTS">
       <span class="float-icon">
-        <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"/></svg>
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+          <path
+            d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z" />
+        </svg>
       </span>
       <span class="float-tooltip">WhatsApp: +91 97304 96789</span>
     </a>
@@ -565,22 +601,41 @@
   <script>
     document.querySelectorAll('.nav-links [data-page="home"]').forEach(link => link.classList.add('active'));
 
-    // Hero Background Slider (Point 7)
+    // Hero Background Slider (All Website Photos with Silky Crossfade & Ken Burns Zoom)
     (function initHeroSlider() {
       const slider = document.querySelector('.hero-bg-slider');
+      const progressBar = document.getElementById('heroSliderBar');
       if (!slider) return;
-      const slides = slider.querySelectorAll('.hero-slide');
+      const slides = Array.from(slider.querySelectorAll('.hero-slide'));
+      if (slides.length <= 1) return;
+
       let currentIdx = 0;
       let timer = null;
+      const slideDuration = 4800; // 4.8 seconds per background slide
+
+      function triggerProgressBar() {
+        if (!progressBar) return;
+        progressBar.style.transition = 'none';
+        progressBar.style.width = '0%';
+        void progressBar.offsetWidth; // Force CSS reflow
+        progressBar.style.transition = `width ${slideDuration}ms linear`;
+        progressBar.style.width = '100%';
+      }
 
       function showSlide(index) {
         slides.forEach(s => s.classList.remove('active'));
         currentIdx = (index + slides.length) % slides.length;
-        if (slides[currentIdx]) slides[currentIdx].classList.add('active');
+        if (slides[currentIdx]) {
+          slides[currentIdx].classList.add('active');
+        }
+        triggerProgressBar();
       }
 
       function startTimer() {
-        timer = setInterval(() => showSlide(currentIdx + 1), 4500);
+        triggerProgressBar();
+        timer = setInterval(() => {
+          showSlide(currentIdx + 1);
+        }, slideDuration);
       }
 
       startTimer();
@@ -658,32 +713,256 @@
     }
 
     // ========================================================
-    // 3. SERVICE BOXES ROTATING SPOTLIGHT
+    // 3. 3D ARCHED SERVICES COVERFLOW CAROUSEL (REFERENCE MATCH)
     // ========================================================
-    function initServicesSpotlight() {
-      const boxes = document.querySelectorAll('.services-grid-home .service-box');
-      if (!boxes.length) return;
-      let activeIndex = 0;
-      let userHovering = false;
+    function initServices3DCoverflow() {
+      const wrapper = document.getElementById('services3DWrapper');
+      const stage = document.getElementById('services3DStage');
+      const prevBtn = document.getElementById('servicePrevBtn');
+      const nextBtn = document.getElementById('serviceNextBtn');
+      const dotsTrack = document.getElementById('serviceDotsTrack');
 
-      boxes.forEach(box => {
-        box.addEventListener('mouseenter', () => {
-          userHovering = true;
-          boxes.forEach(b => b.classList.remove('spotlight-active'));
+      if (!wrapper || !stage) return;
+
+      const cards = Array.from(stage.querySelectorAll('.service-cover-card'));
+      const totalCards = cards.length;
+      if (totalCards === 0) return;
+
+      let activeIndex = 0;
+      let autoPlayTimer = null;
+      const autoPlayInterval = 3200; // Automatically advances every 3.2s
+
+      // Render dots dynamically: circular dots with active elongated pill (matching reference)
+      if (dotsTrack) {
+        dotsTrack.innerHTML = '';
+        cards.forEach((_, idx) => {
+          const dot = document.createElement('button');
+          dot.type = 'button';
+          dot.className = 'services-dot' + (idx === 0 ? ' is-active' : '');
+          dot.setAttribute('aria-label', `Go to service slide ${idx + 1}`);
+          dot.addEventListener('click', (e) => {
+            e.stopPropagation();
+            goTo(idx);
+            restartAutoplay();
+          });
+          dotsTrack.appendChild(dot);
         });
-        box.addEventListener('mouseleave', () => {
-          userHovering = false;
+      }
+
+      function updatePositions() {
+        const isMobile = window.innerWidth < 680;
+        const isTablet = window.innerWidth >= 680 && window.innerWidth < 992;
+        const spacing = isMobile ? 120 : (isTablet ? 170 : 220);
+
+        cards.forEach((card, idx) => {
+          let diff = idx - activeIndex;
+          // Calculate shortest path wrapping around circular array
+          while (diff > totalCards / 2) diff -= totalCards;
+          while (diff < -totalCards / 2) diff += totalCards;
+
+          const absDiff = Math.abs(diff);
+          const sign = Math.sign(diff);
+
+          if (diff === 0) {
+            // Front & center active card: largest scale, fully bright, zero rotation
+            const tz = isMobile ? 80 : 150;
+            card.style.transform = `translate3d(0, 0, ${tz}px) rotateY(0deg) scale(1.05)`;
+            card.style.zIndex = '50';
+            card.style.opacity = '1';
+            card.style.filter = 'none';
+            card.style.pointerEvents = 'auto';
+            card.classList.add('is-active-card');
+          } else if (absDiff === 1) {
+            // Flanking neighbors: angled inward in curved 3D arch
+            const tx = sign * spacing;
+            const ty = isMobile ? 10 : 16;
+            const tz = isMobile ? 20 : 40;
+            const rotY = -sign * 26; // Angled towards viewer
+            const sc = isMobile ? 0.90 : 0.92;
+            card.style.transform = `translate3d(${tx}px, ${ty}px, ${tz}px) rotateY(${rotY}deg) scale(${sc})`;
+            card.style.zIndex = '35';
+            card.style.opacity = '0.9';
+            card.style.filter = 'brightness(0.85)';
+            card.style.pointerEvents = 'auto';
+            card.classList.remove('is-active-card');
+          } else if (absDiff === 2) {
+            // Outer cards: further back along the arc
+            const tx = sign * (spacing * 1.82);
+            const ty = isMobile ? 22 : 32;
+            const tz = isMobile ? -50 : -70;
+            const rotY = -sign * 42;
+            const sc = isMobile ? 0.78 : 0.80;
+            card.style.transform = `translate3d(${tx}px, ${ty}px, ${tz}px) rotateY(${rotY}deg) scale(${sc})`;
+            card.style.zIndex = '20';
+            card.style.opacity = isMobile ? '0.35' : '0.72';
+            card.style.filter = 'brightness(0.65)';
+            card.style.pointerEvents = 'auto';
+            card.classList.remove('is-active-card');
+          } else {
+            // Stacked behind / off-screen cards
+            const tx = sign * (spacing * 2.3);
+            const ty = 40;
+            const tz = -180;
+            const rotY = -sign * 50;
+            card.style.transform = `translate3d(${tx}px, ${ty}px, ${tz}px) rotateY(${rotY}deg) scale(0.68)`;
+            card.style.zIndex = '5';
+            card.style.opacity = '0';
+            card.style.filter = 'brightness(0.4)';
+            card.style.pointerEvents = 'none';
+            card.classList.remove('is-active-card');
+          }
+        });
+
+        // Update active dot in track
+        if (dotsTrack) {
+          const dots = dotsTrack.querySelectorAll('.services-dot');
+          dots.forEach((dot, idx) => {
+            dot.classList.toggle('is-active', idx === activeIndex);
+          });
+        }
+      }
+
+      function goTo(index) {
+        activeIndex = (index + totalCards) % totalCards;
+        updatePositions();
+      }
+
+      function nextSlide() {
+        goTo(activeIndex + 1);
+      }
+
+      function prevSlide() {
+        goTo(activeIndex - 1);
+      }
+
+      function restartAutoplay() {
+        clearInterval(autoPlayTimer);
+        autoPlayTimer = setInterval(nextSlide, autoPlayInterval);
+      }
+
+      // Initialize layout and start automatic movement
+      updatePositions();
+      restartAutoplay();
+
+      // Navigation arrow clicks
+      if (prevBtn) {
+        prevBtn.addEventListener('click', (e) => {
+          e.stopPropagation();
+          prevSlide();
+          restartAutoplay();
+        });
+      }
+
+      if (nextBtn) {
+        nextBtn.addEventListener('click', (e) => {
+          e.stopPropagation();
+          nextSlide();
+          restartAutoplay();
+        });
+      }
+
+      // Clicking any side card rotates it to center
+      cards.forEach((card, idx) => {
+        card.addEventListener('click', (e) => {
+          if (idx !== activeIndex) {
+            e.preventDefault();
+            goTo(idx);
+            restartAutoplay();
+          }
         });
       });
 
-      setInterval(() => {
-        if (userHovering) return;
-        boxes.forEach(b => b.classList.remove('spotlight-active'));
-        if (boxes[activeIndex]) {
-          boxes[activeIndex].classList.add('spotlight-active');
+      // ==========================================
+      // CURSOR SLIDING & DRAG / TOUCH INTERACTION
+      // "it should move automatically after sliding cursor"
+      // ==========================================
+      let startX = 0;
+      let startY = 0;
+      let isPointerDown = false;
+      let hasDragged = false;
+
+      function onPointerStart(clientX, clientY) {
+        isPointerDown = true;
+        hasDragged = false;
+        startX = clientX;
+        startY = clientY;
+        clearInterval(autoPlayTimer); // Pause while user is actively holding/dragging
+      }
+
+      function onPointerMove(clientX, clientY) {
+        if (!isPointerDown) return;
+        const deltaX = clientX - startX;
+        const deltaY = clientY - startY;
+
+        // If user is scrolling vertically on mobile, do not hijack
+        if (Math.abs(deltaY) > Math.abs(deltaX) && !hasDragged) {
+          return;
         }
-        activeIndex = (activeIndex + 1) % boxes.length;
-      }, 3200);
+
+        if (Math.abs(deltaX) > 8) {
+          hasDragged = true;
+          wrapper.classList.add('is-dragging');
+        }
+      }
+
+      function onPointerEnd(clientX) {
+        if (!isPointerDown) return;
+        isPointerDown = false;
+        wrapper.classList.remove('is-dragging');
+
+        const deltaX = clientX - startX;
+        if (hasDragged && Math.abs(deltaX) > 30) {
+          if (deltaX < 0) {
+            nextSlide();
+          } else {
+            prevSlide();
+          }
+        }
+
+        // CRITICAL: Immediately resume automatic movement after sliding cursor!
+        restartAutoplay();
+      }
+
+      // Mouse drag events
+      wrapper.addEventListener('mousedown', (e) => {
+        onPointerStart(e.clientX, e.clientY);
+      });
+
+      window.addEventListener('mousemove', (e) => {
+        if (isPointerDown) {
+          onPointerMove(e.clientX, e.clientY);
+        }
+      });
+
+      window.addEventListener('mouseup', (e) => {
+        if (isPointerDown) {
+          onPointerEnd(e.clientX);
+        }
+      });
+
+      // Touch swipe events
+      wrapper.addEventListener('touchstart', (e) => {
+        if (e.touches.length > 0) {
+          onPointerStart(e.touches[0].clientX, e.touches[0].clientY);
+        }
+      }, { passive: true });
+
+      wrapper.addEventListener('touchmove', (e) => {
+        if (e.touches.length > 0) {
+          onPointerMove(e.touches[0].clientX, e.touches[0].clientY);
+        }
+      }, { passive: true });
+
+      wrapper.addEventListener('touchend', (e) => {
+        if (e.changedTouches.length > 0) {
+          onPointerEnd(e.changedTouches[0].clientX);
+        } else {
+          onPointerEnd(startX);
+        }
+      }, { passive: true });
+
+      // Handle window resize dynamically
+      window.addEventListener('resize', updatePositions);
     }
 
     // ========================================================
@@ -709,6 +988,7 @@
       originalCards.forEach(card => {
         const clone = card.cloneNode(true);
         clone.setAttribute('aria-hidden', 'true');
+        clone.classList.add('is-clone');
         clone.classList.add('is-revealed');
         track.appendChild(clone);
       });
@@ -878,7 +1158,7 @@
       isInitialized = true;
       initStatsCounter();
       initScrollReveal();
-      initServicesSpotlight();
+      initServices3DCoverflow();
       initProductsCarousel();
     }
     document.addEventListener('DOMContentLoaded', initAllAnimations);

@@ -20,7 +20,7 @@
     --bp-card-bg: #ffffff;
     --bp-section-soft: #f4f8fc;
     --bp-section-dark: #07123b;
-    --bp-container: 1180px;
+    --bp-container: 1220px;
     --bp-radius: 8px;
     --bp-radius-lg: 14px;
     --bp-shadow-sm: 0 4px 14px rgba(11, 29, 111, 0.05);
@@ -59,7 +59,7 @@ main * {
 }
 
 .container {
-    width: min(var(--bp-container), 92%);
+    width: min(var(--bp-container, 1220px), 94%);
     margin-inline: auto;
 }
 
@@ -97,11 +97,12 @@ img {
     justify-content: center;
     padding: 45px 0;
     background:
-        radial-gradient(circle at 85% 30%, rgba(45, 156, 219, 0.22) 0%, transparent 55%),
+        radial-gradient(circle at 85% 30%, rgba(45, 156, 219, 0.16) 0%, transparent 55%),
         linear-gradient(90deg,
-            rgba(5, 18, 48, 0.92) 0%,
-            rgba(5, 24, 62, 0.82) 48%,
-            rgba(7, 28, 70, 0.45) 100%),
+            rgba(5, 18, 48, 0.78) 0%,
+            rgba(5, 24, 62, 0.55) 48%,
+            rgba(7, 28, 70, 0.18) 80%,
+            rgba(7, 28, 70, 0.06) 100%),
         url("images/ProductsBg.png") center right / cover no-repeat;
     background-color: #061a40;
     color: var(--bp-white);
@@ -110,13 +111,7 @@ img {
 }
 
 .page-hero::after {
-    content: "";
-    position: absolute;
-    inset: 0;
-    background-image: linear-gradient(rgba(255, 255, 255, 0.03) 1px, transparent 1px),
-        linear-gradient(90deg, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
-    background-size: 38px 38px;
-    pointer-events: none;
+    display: none !important;
 }
 
 .page-hero .container {
@@ -157,11 +152,11 @@ img {
 
 .page-hero h1 {
     color: var(--bp-white);
-    font-size: clamp(2.4rem, 5vw, 4rem);
+    font-size: clamp(1.85rem, 3.2vw, 2.5rem);
     font-weight: 800;
-    line-height: 1.15;
-    letter-spacing: -1px;
-    margin-bottom: 22px;
+    line-height: 1.2;
+    letter-spacing: -0.6px;
+    margin-bottom: 18px;
     max-width: 840px;
     text-shadow: 0 2px 14px rgba(0, 0, 0, 0.55);
 }
@@ -741,10 +736,27 @@ img {
     margin: 0;
 }
 
-.cta-band .btn-primary {
+.cta-band .btn-primary,
+.cta-band .btn {
     flex-shrink: 0;
     padding: 14px 28px;
     font-size: 15px;
+    background: #ffffff !important;
+    color: var(--bp-dark-blue) !important;
+    border: 2px solid #ffffff !important;
+    font-weight: 800 !important;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.25);
+    border-radius: 6px;
+    transition: all 0.25s ease;
+}
+
+.cta-band .btn-primary:hover,
+.cta-band .btn:hover {
+    background: #eef6ff !important;
+    color: var(--bp-light-blue) !important;
+    border-color: #ffffff !important;
+    transform: translateY(-2px);
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.35);
 }
 
 /* =====================================================
@@ -841,9 +853,9 @@ img {
         padding: 35px 0;
         background:
             linear-gradient(180deg,
-                rgba(5, 18, 48, 0.94) 0%,
-                rgba(5, 24, 62, 0.86) 55%,
-                rgba(7, 28, 70, 0.72) 100%),
+                rgba(5, 18, 48, 0.78) 0%,
+                rgba(5, 24, 62, 0.60) 55%,
+                rgba(7, 28, 70, 0.35) 100%),
             url("images/ProductsBg.png") center center / cover no-repeat;
     }
 
@@ -930,7 +942,7 @@ img {
     }
 
     .page-hero h1 {
-        font-size: clamp(1.45rem, 5.8vw, 1.95rem);
+        font-size: clamp(1.35rem, 4.8vw, 1.75rem);
         line-height: 1.22;
         margin-bottom: 10px;
         letter-spacing: -0.4px;
@@ -1170,7 +1182,7 @@ img {
     }
 
     .page-hero h1 {
-        font-size: clamp(1.35rem, 5.5vw, 1.7rem);
+        font-size: clamp(1.18rem, 4.4vw, 1.45rem);
         line-height: 1.2;
         margin-bottom: 8px;
         letter-spacing: -0.3px;

@@ -17,26 +17,39 @@
   <div class="topbar">
     <div class="container topbar-inner">
       <div class="topbar-track" aria-label="Contact details">
-        <span class="topbar-item">☎ <b>Call:</b> <a href="tel:+919730496789">+91 97304 96789</a> / <a href="tel:+919370250537">+91 93702 50537</a></span>
-        <span class="topbar-item">✉ <b>Email:</b> <a href="mailto:bpliftspune@gmail.com">bpliftspune@gmail.com</a></span>
-        <span class="topbar-item">📍 <b>Location:</b> Karvenagar, Pune - 411052</span>
-        <span class="topbar-item">🏢 <b>500+ Lifts across Pune &amp; Still Growing</b> · 24 Years Experience</span>
-        <span class="topbar-item">☎ <b>Call:</b> <a href="tel:+919730496789">+91 97304 96789</a> / <a href="tel:+919370250537">+91 93702 50537</a></span>
-        <span class="topbar-item">✉ <b>Email:</b> <a href="mailto:bpliftspune@gmail.com">bpliftspune@gmail.com</a></span>
-        <span class="topbar-item">📍 <b>Location:</b> Karvenagar, Pune - 411052</span>
-        <span class="topbar-item">🏢 <b>500+ Lifts across Pune &amp; Still Growing</b> · 24 Years Experience</span>
+        <div class="topbar-item topbar-phone">
+          <span class="topbar-icon">☎</span>
+          <a href="tel:+919730496789" class="topbar-link" title="Call BP LIFTS">
+            <span class="phone-full">+91 97304 96789</span>
+            <span class="phone-compact">97304 96789</span>
+          </a>
+          <span class="topbar-sep">/</span>
+          <a href="tel:+919370250537" class="topbar-link" title="Call BP LIFTS Alternate">
+            <span class="phone-full">+91 93702 50537</span>
+            <span class="phone-compact">93702 50537</span>
+          </a>
+        </div>
+        <div class="topbar-item topbar-email">
+          <span class="topbar-icon">✉</span>
+          <a href="mailto:bpliftspune@gmail.com" class="topbar-link" title="Email BP LIFTS">bpliftspune@gmail.com</a>
+        </div>
+        <div class="topbar-item topbar-location">
+          <span class="topbar-icon">📍</span>
+          <span class="loc-full">Karvenagar, Pune - 411052</span>
+          <span class="loc-short">Pune</span>
+        </div>
       </div>
     </div>
   </div>
 
   <!-- MAIN HEADER -->
-  <header class="site-header">
+  <header class="site-header" id="siteHeader">
     <div class="container nav-wrap">
       <a class="brand" href="index.html" aria-label="BP LIFTS home">
         <img src="images/bplogo.jpeg" alt="BP LIFTS Logo" class="site-logo">
       </a>
-      <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
-      <nav class="nav-links" aria-label="Main navigation">
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+      <nav class="nav-links" id="navLinks" aria-label="Main navigation">
         <a href="index.html" data-page="home">Home</a>
         <a href="about.html" data-page="about">About Us</a>
 
@@ -59,7 +72,6 @@
         </div>
 
         <a href="services.html" data-page="services" class="active">Our Services</a>
-
         <a href="contact.html" data-page="contact">Contact Us</a>
         <a class="btn btn-primary" href="contact.html#quote">Get a Quote <span>↗</span></a>
       </nav>
@@ -78,6 +90,18 @@
       </div>
     </section>
 
+    <!-- QUICK SERVICES JUMP NAVIGATOR (INTERACTIVE & SMOOTH SCROLL) -->
+    <div class="services-quick-nav-bar" id="servicesQuickNav">
+      <div class="container">
+        <nav class="services-quick-nav" aria-label="Services quick jump navigation">
+          <a href="#repair" class="quick-pill active"><span class="pill-dot"></span> 🔧 Elevator Repairs</a>
+          <a href="#maintenance" class="quick-pill"><span class="pill-dot"></span> 🛡️ Annual Maintenance (AMC)</a>
+          <a href="#modernization" class="quick-pill"><span class="pill-dot"></span> ⚡ Modernization</a>
+          <a href="#installation" class="quick-pill"><span class="pill-dot"></span> 🏗️ New Installations</a>
+        </nav>
+      </div>
+    </div>
+
     <!-- DETAILED SERVICES LIST -->
     <section class="section" id="services-overview">
       <div class="container">
@@ -88,14 +112,12 @@
             modernizations, discover how BP LIFTS keeps Pune moving safely.</p>
         </div>
 
-
-
         <div class="services-list">
 
           <!-- 1. ELEVATOR REPAIRS (WHITE CARD) -->
-          <article class="service-card reveal-card card-white" id="repair">
+          <article class="service-card reveal-card reveal-from-left card-white" id="repair">
             <div class="service-img-wrap">
-              <img loading="lazy" src="images/elevator_repair.jpg" alt="BP LIFTS Elevator Repair & Diagnostics">
+              <img loading="lazy" src="images/elevator_repair_raw.jpg" alt="BP LIFTS Elevator Repair & Diagnostics">
               <div class="img-badge">
                 <span class="badge-dot"></span> 24/7 Breakdown Response
               </div>
@@ -135,11 +157,9 @@
           </article>
 
           <!-- 2. ANNUAL MAINTENANCE (BLUE CARD) -->
-          <article class="service-card reveal-card card-blue" id="maintenance">
+          <article class="service-card reveal-card reveal-from-right card-blue" id="maintenance">
             <div class="service-img-wrap">
-              <img loading="lazy"
-                src="https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=900&q=80"
-                alt="BP LIFTS Preventive Maintenance & AMC">
+              <img loading="lazy" src="images/annual maintainance.png" alt="BP LIFTS Preventive Maintenance & AMC">
               <div class="img-badge">
                 <span class="badge-dot"></span> 500+ Active Lifts in Pune
               </div>
@@ -179,7 +199,7 @@
           </article>
 
           <!-- 3. MODERNIZATION / UPGRADATION (WHITE CARD) -->
-          <article class="service-card reveal-card card-white" id="modernization">
+          <article class="service-card reveal-card reveal-from-left card-white" id="modernization">
             <div class="service-img-wrap">
               <img loading="lazy"
                 src="https://images.unsplash.com/photo-1511818966892-d7d671e672a2?auto=format&fit=crop&w=900&q=80"
@@ -223,11 +243,9 @@
           </article>
 
           <!-- 4. NEW INSTALLATIONS (BLUE CARD) -->
-          <article class="service-card reveal-card card-blue" id="installation">
+          <article class="service-card reveal-card reveal-from-right card-blue" id="installation">
             <div class="service-img-wrap">
-              <img loading="lazy"
-                src="https://5.imimg.com/data5/SELLER/Default/2025/7/525379591/TI/PP/DL/19271002/elevator-installation-service-500x500.jpg"
-                alt="New Turnkey Elevator Installation">
+              <img loading="lazy" src="images/new_installation.jpg" alt="New Turnkey Elevator Installation">
               <div class="img-badge">
                 <span class="badge-dot"></span> 100% Component Inspected
               </div>
@@ -410,7 +428,7 @@
     </div>
     <div class="container footer-bottom">
       <span>@<span data-year>2026</span> BP LIFTS. All rights reserved.</span>
-      <span>Developed by MindAxis Innovation Pvt. Ltd.</span>
+      <span>Developed by <a href="https://mindaxisinnovation.com/" target="_blank" rel="noopener noreferrer">MindAxis Innovation Pvt. Ltd.</a></span>
     </div>
   </footer>
 
@@ -437,7 +455,9 @@
 
   <script>
     document.querySelectorAll('.nav-links [data-page="services"]').forEach(link => link.classList.add('active'));
+
     (function initServicesPage() {
+      // 1. Enhanced Scroll Reveal with Staggered Cascades
       const revealElements = document.querySelectorAll('.reveal-card');
       if ('IntersectionObserver' in window) {
         const revealObserver = new IntersectionObserver((entries, observer) => {
@@ -449,14 +469,82 @@
           });
         }, {
           root: null,
-          threshold: 0.12,
+          threshold: 0.1,
           rootMargin: '0px 0px -40px 0px'
         });
 
-        revealElements.forEach(el => revealObserver.observe(el));
+        revealElements.forEach((el, i) => {
+          // Stagger delays for sibling pillar cards
+          if (el.classList.contains('pillar-card')) {
+            el.style.transitionDelay = `${(i % 6) * 0.09}s`;
+          }
+          revealObserver.observe(el);
+        });
       } else {
         revealElements.forEach(el => el.classList.add('is-visible'));
       }
+
+      // 2. Interactive Quick Jump Navigator with Live Scrollspy
+      const quickNav = document.getElementById('servicesQuickNav');
+      const navPills = document.querySelectorAll('.quick-pill');
+      const serviceSections = ['repair', 'maintenance', 'modernization', 'installation'].map(id => document.getElementById(id)).filter(Boolean);
+
+      function updateActivePill() {
+        const scrollPosition = window.scrollY + 180;
+        let activeId = '';
+        serviceSections.forEach(section => {
+          const top = section.offsetTop;
+          const height = section.offsetHeight;
+          if (scrollPosition >= top && scrollPosition < top + height) {
+            activeId = section.id;
+          }
+        });
+
+        if (activeId) {
+          navPills.forEach(pill => {
+            const targetId = pill.getAttribute('href').replace('#', '');
+            pill.classList.toggle('active', targetId === activeId);
+          });
+        }
+      }
+
+      window.addEventListener('scroll', updateActivePill, { passive: true });
+
+      // Smooth scroll click handler with header offset
+      navPills.forEach(pill => {
+        pill.addEventListener('click', (e) => {
+          const targetId = pill.getAttribute('href').replace('#', '');
+          const targetEl = document.getElementById(targetId);
+          if (targetEl) {
+            e.preventDefault();
+            const yOffset = -110;
+            const y = targetEl.getBoundingClientRect().top + window.pageYOffset + yOffset;
+            window.scrollTo({ top: y, behavior: 'smooth' });
+            navPills.forEach(p => p.classList.remove('active'));
+            pill.classList.add('active');
+          }
+        });
+      });
+
+      // 3. Subtle 3D Depth Card Tilt on Desktop Hover
+      const cards = document.querySelectorAll('.service-card');
+      cards.forEach(card => {
+        card.addEventListener('mousemove', (e) => {
+          if (window.innerWidth < 992) return;
+          const rect = card.getBoundingClientRect();
+          const x = e.clientX - rect.left;
+          const y = e.clientY - rect.top;
+          const centerX = rect.width / 2;
+          const centerY = rect.height / 2;
+          const rotateX = ((y - centerY) / centerY) * -2.5;
+          const rotateY = ((x - centerX) / centerX) * 2.5;
+          card.style.transform = `perspective(1000px) rotateX(${rotateX}deg) rotateY(${rotateY}deg) translateY(-6px)`;
+        });
+
+        card.addEventListener('mouseleave', () => {
+          card.style.transform = '';
+        });
+      });
     })();
   </script>
 </body>

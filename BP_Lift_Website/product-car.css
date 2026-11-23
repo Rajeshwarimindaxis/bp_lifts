@@ -21,7 +21,7 @@
     --bp-border: #d4e3f0;
     --bp-card-bg: #ffffff;
     --bp-section-soft: #f1f6fa;
-    --bp-container: 1180px;
+    --bp-container: 1220px;
     --bp-radius: 8px;
     --bp-radius-lg: 14px;
     --bp-shadow-sm: 0 4px 14px rgba(5, 16, 38, 0.06);
@@ -54,7 +54,7 @@ main * {
 }
 
 .container {
-    width: min(var(--bp-container), 92%);
+    width: min(var(--bp-container, 1220px), 94%);
     margin-inline: auto;
 }
 
@@ -70,41 +70,39 @@ main * {
     justify-content: center;
     padding: 45px 0;
     background:
-        radial-gradient(circle at 85% 30%, rgba(0, 162, 255, 0.3) 0%, transparent 60%),
-        radial-gradient(circle at 15% 75%, rgba(16, 185, 129, 0.2) 0%, transparent 50%),
+        radial-gradient(circle at 85% 30%, rgba(0, 162, 255, 0.18) 0%, transparent 60%),
+        radial-gradient(circle at 15% 75%, rgba(16, 185, 129, 0.15) 0%, transparent 50%),
         linear-gradient(90deg,
-            rgba(2, 8, 20, 0.98) 0%,
-            rgba(5, 16, 38, 0.92) 55%,
-            rgba(8, 28, 66, 0.72) 100%),
-        url("images/ProductsBg.png") center right / cover no-repeat;
+            rgba(2, 8, 20, 0.80) 0%,
+            rgba(5, 16, 38, 0.55) 50%,
+            rgba(8, 28, 66, 0.20) 80%,
+            rgba(8, 28, 66, 0.06) 100%),
+        url("images/car elevator bg.png") center right / cover no-repeat;
     background-color: #020712;
     color: var(--bp-white);
     border-bottom: 3px solid var(--bp-car-blue);
     overflow: hidden;
 }
 
-.product-hero > .container {
-    width: 100%;
-}
+
 
 .product-hero::after {
-    content: "";
-    position: absolute;
-    inset: 0;
-    background-image:
-        linear-gradient(rgba(0, 162, 255, 0.04) 1px, transparent 1px),
-        linear-gradient(90deg, rgba(0, 162, 255, 0.04) 1px, transparent 1px);
-    background-size: 44px 44px;
-    pointer-events: none;
+    display: none !important;
 }
 
 .product-hero-inner {
     position: relative;
     z-index: 2;
-    display: grid;
-    grid-template-columns: 1.25fr 1fr;
-    gap: 48px;
-    align-items: center;
+    display: block;
+    max-width: 960px;
+    margin-left: 0;
+    margin-right: auto;
+    text-align: left;
+    width: 100%;
+}
+
+.product-hero-info {
+    width: 100%;
 }
 
 .crumb {
@@ -173,10 +171,10 @@ main * {
 
 .product-hero h1 {
     color: var(--bp-white);
-    font-size: clamp(2.3rem, 4.4vw, 3.6rem);
-    letter-spacing: -0.8px;
-    line-height: 1.18;
-    margin: 0 0 22px 0;
+    font-size: clamp(1.85rem, 3.2vw, 2.45rem);
+    letter-spacing: -0.6px;
+    line-height: 1.2;
+    margin: 0 0 16px 0;
     font-weight: 800;
 }
 
@@ -1066,10 +1064,10 @@ main * {
     }
 
     .product-hero h1 {
-        font-size: clamp(1.5rem, 5.8vw, 2.05rem) !important;
+        font-size: clamp(1.35rem, 4.8vw, 1.75rem) !important;
         line-height: 1.22 !important;
         margin-bottom: 12px !important;
-        letter-spacing: -0.4px !important;
+        letter-spacing: -0.3px !important;
         word-break: normal !important;
         overflow-wrap: break-word !important;
     }
@@ -1386,10 +1384,10 @@ main * {
     }
 
     .product-hero h1 {
-        font-size: clamp(1.35rem, 5.5vw, 1.7rem) !important;
+        font-size: clamp(1.18rem, 4.4vw, 1.45rem) !important;
         line-height: 1.2 !important;
         margin-bottom: 10px !important;
-        letter-spacing: -0.3px !important;
+        letter-spacing: -0.25px !important;
     }
 
     .product-hero-desc {
