@@ -612,3 +612,46 @@ p {
     }
 
 }
+/* =====================================================
+   FORM VALIDATION & CONSTRAINT STYLING
+===================================================== */
+.field-hint {
+    font-size: 11.5px;
+    font-weight: 500;
+    color: #64748b;
+    margin-left: 4px;
+}
+
+.field-error-text {
+    display: none;
+    font-size: 12px;
+    font-weight: 600;
+    color: #dc2626;
+    margin-top: 3px;
+    line-height: 1.35;
+}
+
+.form-group input.is-invalid,
+.form-group select.is-invalid,
+.form-group textarea.is-invalid {
+    border-color: #ef4444 !important;
+    background-color: #fef2f2 !important;
+    box-shadow: 0 0 0 3px rgba(239, 68, 68, 0.15) !important;
+}
+
+.form-group input.is-valid,
+.form-group select.is-valid,
+.form-group textarea.is-valid {
+    border-color: #10b981 !important;
+    background-color: #f0fdf4 !important;
+}
+
+.char-counter.char-ok {
+    color: #10b981 !important;
+    font-weight: 700 !important;
+}
+
+.char-counter.char-error {
+    color: #dc2626 !important;
+    font-weight: 700 !important;
+}

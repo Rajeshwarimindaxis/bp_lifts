@@ -149,7 +149,7 @@
 
         <!-- QUOTE & ENQUIRY FORM -->
         <form class="form-card quote-form" id="quote" data-managed="true"
-          action="https://formsubmit.co/bpliftspune@gmail.com" method="POST">
+          action="https://formsubmit.co/bpliftspune@gmail.com" method="POST" novalidate>
           <input type="hidden" name="_captcha" value="false">
           <input type="hidden" name="_subject" value="New BP LIFTS Elevator Enquiry">
           <input type="hidden" name="_template" value="table">
@@ -158,18 +158,26 @@
 
           <div class="form-grid">
             <div class="form-group">
-              <label for="name">Full Name *</label>
-              <input id="name" name="name" required placeholder="Your full name">
+              <label for="name">Full Name * <span class="field-hint">(characters only)</span></label>
+              <input id="name" name="name" required placeholder="e.g. Rajesh Patil"
+                pattern="[A-Za-z\s]{2,60}" title="Only letters and spaces allowed" autocomplete="name">
+              <span class="field-error-text" id="nameError">Full Name must contain only characters (letters and spaces, min. 2).</span>
             </div>
 
             <div class="form-group">
-              <label for="phone">Phone Number *</label>
-              <input id="phone" name="phone" required type="tel" placeholder="+91 97304 96789">
+              <label for="phone">Mobile Number * <span class="field-hint">(compulsory 10 digits)</span></label>
+              <input id="phone" name="phone" required type="tel" placeholder="e.g. 9730496789"
+                pattern="[6-9][0-9]{9}" maxlength="10" inputmode="numeric"
+                title="Compulsory 10-digit mobile number" autocomplete="tel">
+              <span class="field-error-text" id="phoneError">Compulsory 10-digit mobile number required (e.g. 9730496789).</span>
             </div>
 
             <div class="form-group">
-              <label for="email">Email Address</label>
-              <input id="email" name="email" type="email" placeholder="you@example.com">
+              <label for="email">Email Address * <span class="field-hint">(@gmail.com format)</span></label>
+              <input id="email" name="email" required type="email" placeholder="e.g. yourname@gmail.com"
+                pattern="^[a-zA-Z0-9._%+\-]+@gmail\.com$"
+                title="Email must be in valid @gmail.com format" autocomplete="email">
+              <span class="field-error-text" id="emailError">Email must be in valid @gmail.com format (e.g. yourname@gmail.com).</span>
             </div>
 
             <div class="form-group">
@@ -192,6 +200,7 @@
                   <option value="New Installation">New Installation</option>
                 </optgroup>
               </select>
+              <span class="field-error-text" id="typeError">Please select an elevator product or service requirement.</span>
             </div>
 
             <div class="form-group">
@@ -219,9 +228,13 @@
             </div>
 
             <div class="form-group full">
-              <label for="message">Project Requirements / Notes</label>
-              <textarea id="message" name="message"
-                placeholder="Provide details: capacity, door type (Manual/Automatic), timeline, or specific elevator issue..."></textarea>
+              <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 2px;">
+                <label for="message">Project Requirements / Notes * <span class="field-hint">(min. 10 characters)</span></label>
+                <span class="char-counter" id="messageCharCount" style="font-size: 12px; color: #64748b; font-weight: 600;">0 / 10 min characters</span>
+              </div>
+              <textarea id="message" name="message" required minlength="10"
+                placeholder="Provide details: capacity, door type (Manual/Automatic), timeline, or specific elevator issue (minimum 10 characters required)..."></textarea>
+              <span class="field-error-text" id="messageError">Project Requirements / Notes must contain at least 10 characters.</span>
             </div>
             <!-- FORM ALERT (SUCCESS / ERROR NOTIFICATIONS) -->
             <div class="form-group full" id="formAlertContainer" style="display: none;">
@@ -357,12 +370,30 @@
     }
 
     // ==========================================
-    // ENQUIRY FORM SUBMISSION HANDLER
+    // ENQUIRY FORM WITH STRICT CONSTRAINTS VALIDATION
     // Target Email: bpliftspune@gmail.com
+    // Constraints:
+    // 1. Name: only characters (letters and spaces)
+    // 2. Mobile: compulsory 10 digits
+    // 3. Email: must be in @gmail.com format
+    // 4. Notes: minimum 10 characters
     // ==========================================
     (function initContactForm() {
       const form = document.getElementById('quote');
       if (!form) return;
+
+      const nameInput = document.getElementById('name');
+      const phoneInput = document.getElementById('phone');
+      const emailInput = document.getElementById('email');
+      const typeSelect = document.getElementById('type');
+      const messageInput = document.getElementById('message');
+      const charCounter = document.getElementById('messageCharCount');
+
+      const nameError = document.getElementById('nameError');
+      const phoneError = document.getElementById('phoneError');
+      const emailError = document.getElementById('emailError');
+      const typeError = document.getElementById('typeError');
+      const messageError = document.getElementById('messageError');
 
       const formAlertContainer = document.getElementById('formAlertContainer');
       const formAlert = document.getElementById('formAlert');
@@ -383,6 +414,167 @@
       function hideFormAlert() {
         if (!formAlertContainer) return;
         formAlertContainer.style.display = 'none';
+      }
+
+      function setFieldState(input, errorEl, isValid, message) {
+        if (!input) return;
+        if (isValid) {
+          input.classList.remove('is-invalid');
+          input.classList.add('is-valid');
+          if (errorEl) errorEl.style.display = 'none';
+        } else {
+          input.classList.remove('is-valid');
+          input.classList.add('is-invalid');
+          if (errorEl) {
+            if (message) errorEl.textContent = message;
+            errorEl.style.display = 'block';
+          }
+        }
+      }
+
+      function clearFieldState(input, errorEl) {
+        if (!input) return;
+        input.classList.remove('is-valid', 'is-invalid');
+        if (errorEl) errorEl.style.display = 'none';
+      }
+
+      // --- CONSTRAINT 1: NAME (ONLY CHARACTERS) ---
+      function validateName(showFeedback = true) {
+        if (!nameInput) return false;
+        // Real-time sanitization: strip any digits or symbols
+        const raw = nameInput.value;
+        const sanitized = raw.replace(/[^A-Za-z\s]/g, '');
+        if (raw !== sanitized) {
+          nameInput.value = sanitized;
+        }
+
+        const val = nameInput.value.trim();
+        const isValid = val.length >= 2 && /^[A-Za-z\s]+$/.test(val);
+        if (showFeedback) {
+          if (!val) {
+            setFieldState(nameInput, nameError, false, 'Full Name is required (letters only).');
+          } else if (!isValid) {
+            setFieldState(nameInput, nameError, false, 'Only letters and spaces are allowed (minimum 2 characters).');
+          } else {
+            setFieldState(nameInput, nameError, true);
+          }
+        }
+        return isValid;
+      }
+
+      // --- CONSTRAINT 2: MOBILE (COMPULSORY 10 DIGITS) ---
+      function validatePhone(showFeedback = true) {
+        if (!phoneInput) return false;
+        // Real-time sanitization: digits only, max 10
+        const raw = phoneInput.value;
+        const sanitized = raw.replace(/\D/g, '').slice(0, 10);
+        if (raw !== sanitized) {
+          phoneInput.value = sanitized;
+        }
+
+        const val = phoneInput.value.trim();
+        // Compulsory 10 digits
+        const isValid = val.length === 10 && /^[6-9]\d{9}$/.test(val);
+        if (showFeedback) {
+          if (!val) {
+            setFieldState(phoneInput, phoneError, false, 'Mobile number is required (compulsory 10 digits).');
+          } else if (val.length < 10) {
+            setFieldState(phoneInput, phoneError, false, `Compulsory 10 digits required (${val.length}/10 entered).`);
+          } else if (!isValid) {
+            setFieldState(phoneInput, phoneError, false, 'Please enter a valid 10-digit mobile number starting with 6, 7, 8, or 9.');
+          } else {
+            setFieldState(phoneInput, phoneError, true);
+          }
+        }
+        return isValid;
+      }
+
+      // --- CONSTRAINT 3: EMAIL (@gmail.com FORMAT) ---
+      function validateEmail(showFeedback = true) {
+        if (!emailInput) return false;
+        const val = emailInput.value.trim().toLowerCase();
+        // Strict @gmail.com format check: username before @ and strictly gmail.com domain
+        const gmailRegex = /^[a-zA-Z0-9._%+-]+@gmail\.com$/i;
+        const isValid = gmailRegex.test(val);
+        if (showFeedback) {
+          if (!val) {
+            setFieldState(emailInput, emailError, false, 'Email is required and must be in @gmail.com format.');
+          } else if (!isValid) {
+            if (!val.includes('@')) {
+              setFieldState(emailInput, emailError, false, 'Missing "@gmail.com" in email address.');
+            } else if (!val.endsWith('@gmail.com')) {
+              setFieldState(emailInput, emailError, false, 'Email must strictly end with @gmail.com (e.g. yourname@gmail.com).');
+            } else {
+              setFieldState(emailInput, emailError, false, 'Invalid characters in Gmail address. Format: yourname@gmail.com');
+            }
+          } else {
+            setFieldState(emailInput, emailError, true);
+          }
+        }
+        return isValid;
+      }
+
+      // --- REQUIREMENT TYPE ---
+      function validateType(showFeedback = true) {
+        if (!typeSelect) return false;
+        const isValid = Boolean(typeSelect.value);
+        if (showFeedback) {
+          setFieldState(typeSelect, typeError, isValid, 'Please select an elevator requirement.');
+        }
+        return isValid;
+      }
+
+      // --- CONSTRAINT 4: PROJECT REQUIREMENTS / NOTES (MINIMUM 10 CHARACTERS) ---
+      function validateMessage(showFeedback = true) {
+        if (!messageInput) return false;
+        const len = messageInput.value.trim().length;
+        if (charCounter) {
+          charCounter.textContent = `${len} / 10 min characters`;
+          if (len >= 10) {
+            charCounter.className = 'char-counter char-ok';
+          } else if (len > 0) {
+            charCounter.className = 'char-counter char-error';
+          } else {
+            charCounter.className = 'char-counter';
+          }
+        }
+
+        const isValid = len >= 10;
+        if (showFeedback) {
+          if (len === 0) {
+            setFieldState(messageInput, messageError, false, 'Project Requirements / Notes are required (minimum 10 characters).');
+          } else if (!isValid) {
+            setFieldState(messageInput, messageError, false, `Minimum 10 characters required (${len}/10 entered).`);
+          } else {
+            setFieldState(messageInput, messageError, true);
+          }
+        }
+        return isValid;
+      }
+
+      // REAL-TIME INPUT EVENT LISTENERS
+      if (nameInput) {
+        nameInput.addEventListener('input', () => validateName(true));
+        nameInput.addEventListener('blur', () => validateName(true));
+      }
+
+      if (phoneInput) {
+        phoneInput.addEventListener('input', () => validatePhone(true));
+        phoneInput.addEventListener('blur', () => validatePhone(true));
+      }
+
+      if (emailInput) {
+        emailInput.addEventListener('input', () => validateEmail(true));
+        emailInput.addEventListener('blur', () => validateEmail(true));
+      }
+
+      if (typeSelect) {
+        typeSelect.addEventListener('change', () => validateType(true));
+      }
+
+      if (messageInput) {
+        messageInput.addEventListener('input', () => validateMessage(true));
+        messageInput.addEventListener('blur', () => validateMessage(true));
       }
 
       function setLoading(isLoading) {
@@ -425,6 +617,7 @@
           `✓ <b>Thank you, ${details.name}!</b> Your elevator enquiry has been prepared and opened in your email to send directly to <b>${TARGET_EMAIL}</b>.<br><small style="opacity:0.9;">${reasonNotice || 'Please click Send in your email window to complete delivery.'}</small>`
         );
         form.reset();
+        validateMessage(false);
         setLoading(false);
       }
 
@@ -433,20 +626,46 @@
         e.preventDefault();
         hideFormAlert();
 
-        // Extract form values
-        const nameVal = form.querySelector('[name="name"]')?.value.trim() || 'Client';
-        const phoneVal = form.querySelector('[name="phone"]')?.value.trim() || '';
-        const emailVal = form.querySelector('[name="email"]')?.value.trim() || 'Not specified';
-        const typeVal = form.querySelector('[name="type"]')?.value || 'General Elevator Enquiry';
+        // RUN ALL VALIDATIONS
+        const isNameOk = validateName(true);
+        const isPhoneOk = validatePhone(true);
+        const isEmailOk = validateEmail(true);
+        const isTypeOk = validateType(true);
+        const isMessageOk = validateMessage(true);
+
+        const errors = [];
+        if (!isNameOk) errors.push('Full Name must contain only characters (letters and spaces, minimum 2).');
+        if (!isPhoneOk) errors.push('Mobile Number must be compulsory 10 digits (starting with 6, 7, 8, or 9).');
+        if (!isEmailOk) errors.push('Email Address must be in valid @gmail.com format (e.g. yourname@gmail.com).');
+        if (!isTypeOk) errors.push('Please select your Elevator Requirement.');
+        if (!isMessageOk) errors.push('Project Requirements / Notes must contain at least 10 characters.');
+
+        if (errors.length > 0) {
+          const listHtml = errors.map(err => `<li>${err}</li>`).join('');
+          showFormAlert(
+            'error',
+            `<b>⚠️ Please resolve the following requirement(s) before submitting:</b><ul style="margin: 6px 0 0 18px; padding: 0;">${listHtml}</ul>`
+          );
+
+          // Focus first invalid input
+          if (!isNameOk) nameInput.focus();
+          else if (!isPhoneOk) phoneInput.focus();
+          else if (!isEmailOk) emailInput.focus();
+          else if (!isTypeOk) typeSelect.focus();
+          else if (!isMessageOk) messageInput.focus();
+
+          return;
+        }
+
+        // Extract clean values
+        const nameVal = nameInput.value.trim();
+        const phoneVal = phoneInput.value.trim();
+        const emailVal = emailInput.value.trim();
+        const typeVal = typeSelect.value;
         const buildingVal = form.querySelector('[name="building"]')?.value || 'Not specified';
         const floorsVal = form.querySelector('[name="floors"]')?.value || 'Not specified';
         const locationVal = form.querySelector('[name="location"]')?.value.trim() || 'Pune';
-        const messageVal = form.querySelector('[name="message"]')?.value.trim() || 'No additional notes provided';
-
-        if (!nameVal || !phoneVal || !typeVal) {
-          showFormAlert('error', 'Please fill in all required fields marked with * (Name, Phone, Requirement).');
-          return;
-        }
+        const messageVal = messageInput.value.trim();
 
         const enquiryData = {
           name: nameVal,
@@ -490,6 +709,12 @@
               `✓ <b>Thank you, ${nameVal}!</b> Your elevator enquiry has been sent successfully to <b>${TARGET_EMAIL}</b>. An engineer from BP LIFTS will contact you shortly.`
             );
             form.reset();
+            // Clear validation styling
+            [nameInput, phoneInput, emailInput, typeSelect, messageInput].forEach(inp => clearFieldState(inp));
+            if (charCounter) {
+              charCounter.textContent = '0 / 10 min characters';
+              charCounter.className = 'char-counter';
+            }
           } else {
             console.warn('FormSubmit returned error status, using email fallback:', data);
             openEmailFallback(enquiryData, 'Sent directly via email client to ensure instant delivery.');
