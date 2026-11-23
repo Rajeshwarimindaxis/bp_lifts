@@ -2264,3 +2264,80 @@ body>.back-top.visible {
     display: none !important;
     background-image: none !important;
 }
+
+/* =====================================================
+   CALL ACTION BUTTON (MAIN SECTIONS ACROSS ALL PAGES)
+===================================================== */
+.btn-call,
+.btn-secondary,
+.overview-actions .btn-secondary,
+.overview-actions .btn-call {
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    gap: 8px !important;
+    min-height: 48px !important;
+    padding: 12px 24px !important;
+    background: linear-gradient(135deg, #071552 0%, #0B1D6F 100%) !important;
+    color: #ffffff !important;
+    border: 1.5px solid rgba(255, 255, 255, 0.28) !important;
+    border-radius: 6px !important;
+    font-size: 14.5px !important;
+    font-weight: 700 !important;
+    line-height: 1.2 !important;
+    text-decoration: none !important;
+    box-shadow: 0 4px 14px rgba(11, 29, 111, 0.28) !important;
+    transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1) !important;
+    white-space: nowrap !important;
+    cursor: pointer !important;
+}
+
+.btn-call .call-btn-icon,
+.btn-secondary .call-btn-icon {
+    font-size: 15px;
+    display: inline-block;
+    transition: transform 0.22s ease;
+}
+
+.btn-call:hover,
+.btn-secondary:hover,
+.overview-actions .btn-secondary:hover,
+.overview-actions .btn-call:hover {
+    background: linear-gradient(135deg, #0264AD 0%, #0077D4 100%) !important;
+    color: #ffffff !important;
+    border-color: #0264AD !important;
+    transform: translateY(-2px) !important;
+    box-shadow: 0 8px 24px rgba(2, 100, 173, 0.38) !important;
+    text-decoration: none !important;
+}
+
+.btn-call:hover .call-btn-icon,
+.btn-secondary:hover .call-btn-icon {
+    transform: scale(1.18) rotate(-10deg);
+}
+
+.btn-call:active,
+.btn-secondary:active {
+    transform: translateY(0) !important;
+}
+
+/* Hotline badge in CTA band */
+.cta-hotline-note a {
+    display: inline-flex !important;
+    align-items: center !important;
+    gap: 6px !important;
+    padding: 6px 14px !important;
+    background: rgba(255, 255, 255, 0.16) !important;
+    border: 1px solid rgba(255, 255, 255, 0.45) !important;
+    border-radius: 999px !important;
+    color: #ffffff !important;
+    font-weight: 700 !important;
+    text-decoration: none !important;
+    transition: all 0.22s ease !important;
+}
+
+.cta-hotline-note a:hover {
+    background: #ffffff !important;
+    color: var(--bp-dark-blue, #0B1D6F) !important;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.25) !important;
+}
